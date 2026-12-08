@@ -1,0 +1,28 @@
+{
+  "name": "taoge-ai-native-business-driver",
+  "version": "1.0.0",
+  "skill_md_lines": 281,
+  "skill_md_bytes": 21917,
+  "skill_md_sha256": "20f95b9df03ecc47",
+  "references": 4,
+  "references_files": [
+    "geo-ai-mind-playbook.md",
+    "ai-employee-cards.md",
+    "org-brain-path.md",
+    "source-notes.md"
+  ],
+  "has_assets": false,
+  "spec_check": {
+    "skill_md_le_400_lines": true,
+    "has_references": true
+  },
+  "source": {
+    "title": "复盘有赞的AI进化（业务视角）",
+    "author": "有赞",
+    "updated": "2026-12-03",
+    "url": "https://qima.feishu.cn/wiki/Hi90w2WpQiwcLCk9GSMcHUGmnHc",
+    "chars": 26880
+  },
+  "generated_at": "2026-12-08",
+  "generator": "distill-from-feishu-wiki（原文全文读取后蒸馏，未引入原文以外事实）"
+}
