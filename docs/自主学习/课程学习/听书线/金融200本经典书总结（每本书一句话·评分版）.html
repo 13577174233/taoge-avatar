@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金融200本经典书总结（每本书一句话·评分版）</title>
+<style>
+:root{--ink:#16202c;--sub:#5c6b7a;--line:#e3e7ec;--gold:#9a7b3f;--navy:#1d3557;--bg:#fbfaf7;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:64px 32px 96px}
+header.hero{border-bottom:2px solid var(--ink);padding-bottom:28px;margin-bottom:32px}
+.eyebrow{font-family:"PingFang SC",sans-serif;font-size:12px;letter-spacing:.28em;color:var(--gold)}
+h1{font-size:38px;line-height:1.35;margin:14px 0 10px;font-weight:700}
+.sub{color:var(--sub);font-size:15px;font-family:"PingFang SC",sans-serif}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:32px 0 24px}
+.stat{background:var(--card);padding:18px 16px}
+.stat b{display:block;font-size:26px;font-weight:700;color:var(--navy);font-family:"PingFang SC",sans-serif}
+.stat span{font-size:12.5px;color:var(--sub);font-family:"PingFang SC",sans-serif}
+.note{font-size:13.5px;color:var(--sub);font-family:"PingFang SC",sans-serif;border-left:3px solid var(--gold);padding:2px 0 2px 14px;margin:0 0 32px}
+.top{border:1px solid var(--line);background:var(--card);padding:22px 26px;margin:0 0 48px}
+.top h2{margin:0 0 12px;font-size:16px;font-family:"PingFang SC",sans-serif;letter-spacing:.08em}
+.top ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px 18px}
+.top li{font-family:"PingFang SC",sans-serif;font-size:13px;color:#33414f;display:flex;gap:8px;align-items:baseline}
+.tn{font-size:10.5px;color:#a8b3bf;font-family:"Menlo",monospace}
+.ts{margin-left:auto;color:var(--gold);font-size:12px}
+.batch{margin-bottom:64px}
+.batch-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:8px}
+.batch-head h2{font-size:22px;margin:0}
+.tag{font-family:"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.12em;color:#fff;background:var(--navy);padding:3px 9px;border-radius:2px}
+.rng{font-family:"PingFang SC",sans-serif;font-size:12.5px;color:var(--sub);margin-left:auto}
+.vol{margin-top:28px}
+.vol h3{font-size:15px;font-family:"PingFang SC",sans-serif;letter-spacing:.06em;color:var(--gold);margin:0 0 10px;font-weight:600}
+.vol h3 .cnt{color:var(--sub);font-weight:400;margin-left:10px;font-size:12px}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;gap:18px;padding:14px 2px;border-bottom:1px dashed var(--line)}
+.list li:hover{background:#fffdf8}
+.no{font-family:"SF Mono",Menlo,monospace;font-size:11.5px;color:#9aa6b2;padding-top:5px;min-width:64px}
+.txt{flex:1}
+.bm{margin:0;font-size:16.5px;font-weight:700}
+.au{font-family:"PingFang SC",sans-serif;font-size:11.5px;color:var(--sub);font-weight:400;margin-left:10px}
+.one{margin:4px 0 0;font-size:14.8px;color:#33414f;line-height:1.8}
+.sc{min-width:52px;text-align:right;font-family:"PingFang SC",sans-serif;padding-top:2px}
+.sc b{display:block;font-size:17px;color:var(--navy)}
+.sc span{font-size:10.5px;color:var(--gold);letter-spacing:.1em}
+footer{border-top:1px solid var(--line);padding-top:22px;color:var(--sub);font-size:12.5px;font-family:"PingFang SC",sans-serif}
+@media (max-width:860px){.wrap{padding:40px 20px 72px}h1{font-size:27px}.stats{grid-template-columns:repeat(2,1fr)}.top ul{grid-template-columns:1fr}.list li{gap:12px}.no{min-width:56px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="eyebrow">听书线 · 金融书目总览 · 评分版</div>
+  <h1>金融200本经典书总结</h1>
+  <p class="sub">每本书一句话，附编辑评分与阅读分层：必读／精读／选读／备查。</p>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>200</b><span>书目总数</span></div>
+  <div class="stat"><b>3.76</b><span>平均评分</span></div>
+  <div class="stat"><b>42</b><span>必读 ≥4.5</span></div>
+  <div class="stat"><b>60</b><span>精读 4.0—4.4</span></div>
+  <div class="stat"><b>96</b><span>选读 3.0—3.9</span></div>
+</div>
+
+<p class="note">评分口径：1—5 分、0.5 分档，三项权重——原典地位 40%、可迁移框架 35%、听书解读还原度 25%。评分是阅读优先级，不是对原书学术价值的裁定。一句话由各书已落盘稿件抽取压缩，未引入书外信息。取数时间 2026-12-11。</p>
+
+<div class="top">
+  <h2>必读清单（≥4.5，共 42 本）</h2>
+  <ul><li><span class="tn">01</span>技术革命与金融资本<span class="ts">4.5</span></li><li><span class="tn">02</span>千年金融史<span class="ts">4.5</span></li><li><span class="tn">03</span>债务危机<span class="ts">4.5</span></li><li><span class="tn">04</span>非理性繁荣<span class="ts">4.5</span></li><li><span class="tn">05</span>彼得·林奇的成功投资<span class="ts">4.5</span></li><li><span class="tn">06</span>巴菲特之道<span class="ts">4.5</span></li><li><span class="tn">07</span>穷查理宝典<span class="ts">5.0</span></li><li><span class="tn">08</span>查理·芒格传<span class="ts">4.5</span></li><li><span class="tn">09</span>投资最重要的事<span class="ts">4.5</span></li><li><span class="tn">10</span>漫步华尔街<span class="ts">4.5</span></li><li><span class="tn">11</span>反脆弱<span class="ts">4.5</span></li><li><span class="tn">12</span>黑天鹅<span class="ts">4.5</span></li><li><span class="tn">13</span>征服市场的人<span class="ts">4.5</span></li><li><span class="tn">14</span>股票作手回忆录<span class="ts">4.5</span></li><li><span class="tn">15</span>摩根财团<span class="ts">4.5</span></li><li><span class="tn">16</span>行动的勇气<span class="ts">4.5</span></li><li><span class="tn">17</span>21世纪资本论<span class="ts">4.5</span></li><li><span class="tn">18</span>大转型<span class="ts">4.5</span></li><li><span class="tn">19</span>共同基金常识<span class="ts">4.5</span></li><li><span class="tn">20</span>芒格之道<span class="ts">4.5</span></li><li><span class="tn">21</span>就业、利息与货币通论<span class="ts">4.5</span></li><li><span class="tn">22</span>“错误”的行为<span class="ts">4.5</span></li><li><span class="tn">23</span>战略历程<span class="ts">4.5</span></li><li><span class="tn">24</span>卓有成效的管理者<span class="ts">4.5</span></li><li><span class="tn">25</span>大空头<span class="ts">4.5</span></li><li><span class="tn">26</span>说谎者的扑克牌<span class="ts">4.5</span></li><li><span class="tn">27</span>门口的野蛮人<span class="ts">4.5</span></li><li><span class="tn">28</span>随机漫步的傻瓜<span class="ts">4.5</span></li><li><span class="tn">29</span>光荣与梦想1：大萧条<span class="ts">4.5</span></li><li><span class="tn">30</span>财富的起源<span class="ts">4.5</span></li><li><span class="tn">31</span>好的经济学<span class="ts">4.5</span></li><li><span class="tn">32</span>贫穷的本质<span class="ts">4.5</span></li><li><span class="tn">33</span>凯恩斯传<span class="ts">4.5</span></li><li><span class="tn">34</span>世界秩序<span class="ts">4.5</span></li><li><span class="tn">35</span>论中国<span class="ts">4.5</span></li><li><span class="tn">36</span>大分流：欧洲、中国及现代世界经济的发展<span class="ts">4.5</span></li><li><span class="tn">37</span>枪炮、病菌与钢铁<span class="ts">4.5</span></li><li><span class="tn">38</span>德鲁克管理思想精要<span class="ts">4.5</span></li><li><span class="tn">39</span>管理的实践<span class="ts">4.5</span></li><li><span class="tn">40</span>创新与企业家精神<span class="ts">4.5</span></li><li><span class="tn">41</span>竞争优势<span class="ts">4.5</span></li><li><span class="tn">42</span>基业长青<span class="ts">4.5</span></li></ul>
+</div>
+
+<section class="batch">
+<div class="batch-head"><h2>第一批</h2><span class="tag">TS-001—040</span><span class="rng">40 本</span></div>
+<div class="vol"><h3>卷一 货币与金融本源<span class="cnt">11 本</span></h3><ul class="list">
+<li><div class="no">TS-001</div><div class="txt"><p class="bm">货币的秩序<span class="au">本力</span></p><p class="one">三个看似无关的画面（稳定币、黄金、美债）其实同源，都是国际货币体系在换锚，这本书给的是分辨噪音与信号的尺子。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-002</div><div class="txt"><p class="bm">觉醒的投资<span class="au">本力</span></p><p class="one">决定投资行为的不是知识而是动机，所以行为金融治不了的病，要靠容器和制度来治。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-003</div><div class="txt"><p class="bm">止损<span class="au">听书团队</span></p><p class="one">学别人的成功没有用，成功是开放集、失败才是封闭集，这本书是一份事故报告而不是操作手册。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-004</div><div class="txt"><p class="bm">技术革命与金融资本<span class="au">黄汉城</span></p><p class="one">用两百年五次技术浪潮当镜子：AI 是不是泡沫，要看它处在狂飙期还是崩溃期，崩完还剩什么才是真问题。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-005</div><div class="txt"><p class="bm">经济动力学<span class="au">钱言</span></p><p class="one">你的财富是「算」出来的不是「取」出来的，账面价值在真正兑现的那一刻就已经变了。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-006</div><div class="txt"><p class="bm">钱从哪里来7重置<span class="au">香帅</span></p><p class="one">体感极差与股市大涨可以同时成立，因为钱在切换、出海、重置，要看资金流向而不是看情绪。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-007</div><div class="txt"><p class="bm">货币从哪里来<span class="au">钱言</span></p><p class="one">央行既决定不了信贷总量也决定不了信贷去向，货币数量与流向由商业银行的信心和抵押品偏好造出来。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-008</div><div class="txt"><p class="bm">货币野史<span class="au">钱言</span></p><p class="one">把货币从「商品」改回「债权」：既然货币本质是债务记录，削减债务就是系统维护，而不是违约。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-009</div><div class="txt"><p class="bm">千年金融史<span class="au">徐玲</span></p><p class="one">金融是让金钱穿越时间与空间的技术，它不是文明的产物，而是文明得以展开的前提。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-010</div><div class="txt"><p class="bm">金融的本质<span class="au">小云</span></p><p class="one">金融危机的本质是信心断裂加期限错配，央行的全部行为——最后贷款人、救谁不救谁、QE——都能从这个定义推出来。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-011</div><div class="txt"><p class="bm">现代货币理论<span class="au">钱言</span></p><p class="one">MMT 的约束不在财政账本而在产能与通胀，所以它是一套可观测的诊断工具，不是印钞许可证。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷二 危机·泡沫·周期<span class="cnt">6 本</span></h3><ul class="list">
+<li><div class="no">TS-012</div><div class="txt"><p class="bm">1929年大崩盘<span class="au">刘怡</span></p><p class="one">1929 不是道德故事而是结构报告：三个指标早已亮红灯，救市失败是因为救的人和被救的人共用同一张资产负债表。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-013</div><div class="txt"><p class="bm">大癫狂<span class="au">董鸿英</span></p><p class="one">投机、宗教狂热、末日恐慌是同一台机器的三种输出，燃料分别是贪婪、盲从与恐惧。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-014</div><div class="txt"><p class="bm">债务危机<span class="au">汪恒</span></p><p class="one">债务危机是现金流工程问题：还债所需的钱超过经济体能够提供的钱，所以它必然周期性复发，也必然能分段处理。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-015</div><div class="txt"><p class="bm">大而不倒<span class="au">石风</span></p><p class="one">泡沫只是点火，把火变成森林大火的是层层衍生的产品与拴在同一根绳上的所有人，而救不救算的是政治账。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-016</div><div class="txt"><p class="bm">非理性繁荣<span class="au">汪恒</span></p><p class="one">泡沫是一场没有骗子的庞氏：四台结构推力加四个心理偏见，让每一代人都真诚地相信自己这代不一样。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-017</div><div class="txt"><p class="bm">逃不开的经济周期<span class="au">哈希</span></p><p class="one">萧条的唯一原因是繁荣，把危机看作机器在正常运转，对策就从逃离周期变成认清位置、与周期共生。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷三 投资大师方法论<span class="cnt">7 本</span></h3><ul class="list">
+<li><div class="no">TS-018</div><div class="txt"><p class="bm">彼得·林奇的成功投资<span class="au">谭昊</span></p><p class="one">业余投资者在十倍股上有结构性优势，因为专业资金被「不敢买不知名公司」的压力锁在共识形成之后。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-019</div><div class="txt"><p class="bm">战胜华尔街<span class="au">金璐</span></p><p class="one">买五只、算股价与收益比、六个月复查：赢的关键不是选股天赋，而是按行业换打法。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-020</div><div class="txt"><p class="bm">巴菲特之道<span class="au">于利强</span></p><p class="one">巴菲特的方法是三段递进：先接受「买公司」这个前提，才有四好标准，才有能力圈与逆向纪律。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-021</div><div class="txt"><p class="bm">穷查理宝典<span class="au">闫冠男</span></p><p class="one">多元思维模型不是知识收藏，而是一种「我可能错」的态度加一副跨学科的格栅。</p></div><div class="sc"><b>5.0</b><span>必读</span></div></li>
+<li><div class="no">TS-022</div><div class="txt"><p class="bm">查理·芒格传<span class="au">成甲</span></p><p class="one">芒格的每一次转折都发生在逆境里，品格不是天赋，是从挫折里长出来的。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-023</div><div class="txt"><p class="bm">原则：应对变化中的世界秩序<span class="au">徐学勤</span></p><p class="one">用 500 年 9 国 18 个因子看兴衰：帝国不是被打败的，是财政、债务与内部冲突同时到期的结果。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-024</div><div class="txt"><p class="bm">周期<span class="au">于利强</span></p><p class="one">周期不可预测但可定位，知道自己在哪一段，比猜拐点有用得多。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷四 估值·护城河·选股<span class="cnt">5 本</span></h3><ul class="list">
+<li><div class="no">TS-025</div><div class="txt"><p class="bm">投资最重要的事<span class="au">李睿睿</span></p><p class="one">投资最重要的事只有四个字——逆势而上，前提是你能算出价值并扛得住时间。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-026</div><div class="txt"><p class="bm">巴菲特的护城河<span class="au">金璐</span></p><p class="one">护城河不是优点清单，而是「这家公司凭什么把资本回报率长期撑在对手之上」。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-027</div><div class="txt"><p class="bm">资本回报<span class="au">哈希</span></p><p class="one">行业利润的拐点写在供给侧的资本开支上，与其猜需求，不如数产能。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-028</div><div class="txt"><p class="bm">低风险，高回报<span class="au">哈希</span></p><p class="one">「高风险高回报」是模型假设的推论，「低风险高回报」才是数据的观察，差别在于假设是否成立。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-029</div><div class="txt"><p class="bm">漫步华尔街<span class="au">丁雨</span></p><p class="one">短期价格是随机的，所以别赌预测，用分散、低成本、少交易去收市场给的那份平均回报。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷五 风险·概率·行为<span class="cnt">5 本</span></h3><ul class="list">
+<li><div class="no">TS-030</div><div class="txt"><p class="bm">反脆弱<span class="au">毛昆仑</span></p><p class="one">反脆弱不是抗风险，而是把自己摆到波动越大越受益的结构里，用小成本多次试错。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-031</div><div class="txt"><p class="bm">黑天鹅<span class="au">徐玲</span></p><p class="one">人不是被黑天鹅打败的，是被「以为自己算得清」这件事打败的。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-032</div><div class="txt"><p class="bm">非对称风险<span class="au">徐玲</span></p><p class="one">黑天鹅是有人把风险和收益切开、自己拿走收益那一半造成的人造物，解药是让决策者押上自己的皮。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-033</div><div class="txt"><p class="bm">对赌<span class="au">汪恒</span></p><p class="one">决策质量只能用过程衡量，不能用结果衡量，因为结果里混着不归你管的运气。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-034</div><div class="txt"><p class="bm">大概率思维<span class="au">哈希</span></p><p class="one">把历史当成数据库筛出稳定规律，按概率下注，不因一次波动就改掉正确的方法。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷六 中国与货币秩序<span class="cnt">3 本</span></h3><ul class="list">
+<li><div class="no">TS-035</div><div class="txt"><p class="bm">中国是部金融史<span class="au">小云</span></p><p class="one">王朝兴衰不在道德而在制度：能让普通人愿意种田、做买卖、生孩子的制度，国就强。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-036</div><div class="txt"><p class="bm">大崛起<span class="au">钱言</span></p><p class="one">中国高增长的直接动力是「土地金融」：政府把土地变成可抵押的信用，向未来借钱造城，再卖地还债。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-037</div><div class="txt"><p class="bm">时运变迁<span class="au">刘怡</span></p><p class="one">国际货币体系不是设计出来的，是实力撑出来再靠大国协调勉强维持的；美元垮在一道算术题上，不是阴谋。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷七 个人财富与配置<span class="cnt">3 本</span></h3><ul class="list">
+<li><div class="no">TS-038</div><div class="txt"><p class="bm">金钱心理学<span class="au">本力</span></p><p class="one">财富积累八成靠行为：能不能一直留在牌桌上，能不能熬过复利前那段漫长而没有反馈的时间。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-039</div><div class="txt"><p class="bm">持续买入<span class="au">李璞</span></p><p class="one">财富构建只有两步——储蓄攒本金、本金买资产；本金小的时候省钱，本金大的时候配置，全程不择时。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-040</div><div class="txt"><p class="bm">邻家的百万富翁<span class="au">李璞</span></p><p class="one">判断财富是否健康不看净资产绝对值，看它配不配得上你的年龄和收入。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+</ul></div>
+</section>
+<section class="batch">
+<div class="batch-head"><h2>第二批</h2><span class="tag">TS-041—080</span><span class="rng">40 本</span></div>
+<div class="vol"><h3>卷一 股票与交易<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-041</div><div class="txt"><p class="bm">沃伦·巴菲特：终极金钱心智<span class="au">哈希</span></p><p class="one">巴菲特稀缺的不是估值公式，而是一套把「怎么想钱」变成「怎么想世界」的心智结构，公式只是它的输出。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-042</div><div class="txt"><p class="bm">征服市场的人<span class="au">钱言</span></p><p class="one">文艺复兴的奇迹不是数学比人聪明，而是用系统化执行把 51% 的微小胜率放大成年化 66%。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-043</div><div class="txt"><p class="bm">股票作手回忆录<span class="au">于利强</span></p><p class="one">利弗莫尔的三条法则其实是一条：亏损从来不是行情问题，而是人性弱点的账单。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-044</div><div class="txt"><p class="bm">海龟交易法则<span class="au">王海</span></p><p class="one">海龟法则的参数今天已不能照抄，但它留下两件长期有效的东西：把人从情绪里拖出来的机械规则，和对「好系统为何必然失效」的解释。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-045</div><div class="txt"><p class="bm">邓普顿教你逆向投资<span class="au">谭昊</span></p><p class="one">逆向投资不是反着做，而是把大众的极度悲观当成一种可计量的价格错配，用广度换深度、用时间换空间。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-046</div><div class="txt"><p class="bm">战胜一切市场的人<span class="au">于利强</span></p><p class="one">只有统计上可证明且可重复的才算优势，而把优势变成钱的那一步不是判断，是仓位。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-047</div><div class="txt"><p class="bm">投资中最简单的事<span class="au">成甲</span></p><p class="one">投资能「简单」，因为你可以挑战场：只在好行业里有定价权、且价格明显低于价值时集中出手。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-048</div><div class="txt"><p class="bm">巴菲特传<span class="au">Hi-Finance</span></p><p class="one">巴菲特的复利是三段递进：少年练出商业本能、中年从「便宜」升级到「好公司」、晚年拿到保险浮存金这台低成本资金机器。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷二 投资框架<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-049</div><div class="txt"><p class="bm">我从达尔文那里学到的投资知识<span class="au">本力</span></p><p class="one">把市场当生态系统、把企业当物种：先不给致命风险任何机会，再驯化可承受的风险，靠幂律加不乱动完成复利。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-050</div><div class="txt"><p class="bm">文明，现代化，价值投资与中国<span class="au">哈希</span></p><p class="one">用两百年数据证明股票是唯一能长期复利的资产，再用文明三级跳解释这份复利从哪来。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-051</div><div class="txt"><p class="bm">耐心的资本<span class="au">哈希</span></p><p class="one">长期投资不是性格问题，而是钱的性质、合约的期限、业绩的口径这三件制度设计问题。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-052</div><div class="txt"><p class="bm">万亿指数<span class="au">董鸿英</span></p><p class="one">指数基金是用统计学承认自己无知，但当被动资金集中到三巨头手里，它开始反过来消解「被动」本身。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-053</div><div class="txt"><p class="bm">柏基投资之道<span class="au">本力</span></p><p class="one">柏基把价值投资的锚从「现金流的确定性」换成「技术进步的确定性」，再用二十年合伙制保证判断不被赎回打断。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-054</div><div class="txt"><p class="bm">斯多葛投资哲学<span class="au">本力</span></p><p class="one">斯多葛式投资把顺序倒过来：先修人，再修承受力，最后才谈收益，财富是自我管理的副产品。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-055</div><div class="txt"><p class="bm">风险投资史<span class="au">哈希</span></p><p class="one">风险投资不是广撒网撞运气，而是在指数法则下把运气工程化：投前筛人、投中争取、投后供给资源。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-056</div><div class="txt"><p class="bm">钱：7步创造终身收入<span class="au">哈希</span></p><p class="one">七步是一条顺序不可倒的流水线，多数人卡在「承认自己赢不了市场」这一步。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷三 金融体系<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-057</div><div class="txt"><p class="bm">信心的博弈<span class="au">有容</span></p><p class="one">央行三百年只做一件事：在公与私、独立与附属之间找平衡；信用货币时代它真正管理的是信心。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-058</div><div class="txt"><p class="bm">金融的价值<span class="au">哈希</span></p><p class="one">金融的价值不在规模而在匹配，中国的问题是以银行为主、以抵押为凭的旧模式跟不上创新驱动的增长。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-059</div><div class="txt"><p class="bm">近代中国的银行业<span class="au">裴鹏程</span></p><p class="one">近代华资银行的崛起靠四步自我改造：私有化、集中化、经营变革、组织变革，把舶来品变成中国现代企业的试验田。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-060</div><div class="txt"><p class="bm">债务与国家的崛起<span class="au">朱步冲</span></p><p class="one">西方崛起的关键不是抢到多少金银，而是先学会用时间换空间；公债因此不只是融资工具，更是现代政治制度的催生婆。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-061</div><div class="txt"><p class="bm">摩根财团<span class="au">徐玲</span></p><p class="one">摩根史是私人信用替代国家能力、又在国家能力成长后被制度切割的历史。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-062</div><div class="txt"><p class="bm">灭火<span class="au">徐玲</span></p><p class="one">危机是干柴加火星的结构性事故，而真正让火失控的，是灭火工具在起火之前就已经划定的制度边界。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-063</div><div class="txt"><p class="bm">行动的勇气<span class="au">《读书》杂志社</span></p><p class="one">伯南克的每一次「勇气」都不是突破规则，而是在规则缝隙里找一条可行的路：工具与权限在火起之前就决定了结局。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-064</div><div class="txt"><p class="bm">货币简史<span class="au">罗三洋</span></p><p class="one">货币的本质不是交换媒介而是可流通的信用，它一路改良只是为了让价值流动得更符合人性。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷四 财经与大国<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-065</div><div class="txt"><p class="bm">21世纪资本论<span class="au">徐玲</span></p><p class="one">20 世纪的平等是一次事故，外力一旦消退，r&gt;g 就会让财富自动向存量集中，21 世纪回到世袭资本主义。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-066</div><div class="txt"><p class="bm">国家为什么会失败<span class="au">未晚</span></p><p class="one">国家贫富取决于制度类型：包容性制度让人人愿意栽树，榨取性制度让无人愿意栽树。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-067</div><div class="txt"><p class="bm">大转型<span class="au">徐玲</span></p><p class="one">市场社会不是自然演化出来的，是国家用暴力与立法造出来的，所以社会必然反弹——这就是双重运动。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-068</div><div class="txt"><p class="bm">繁荣与停滞<span class="au">张斌</span></p><p class="one">宽松是有效的，日本失去的二十年不是宽松无效，而是宽松做得不够，且被两种流行观念拖住。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-069</div><div class="txt"><p class="bm">美国增长的起落<span class="au">徐玲</span></p><p class="one">美国 145 年增长先加速后减速：第二次工业革命把生活方式一次定型，第三次只改造了娱乐与通信。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-070</div><div class="txt"><p class="bm">债务和魔鬼<span class="au">伟萍</span></p><p class="one">信贷制度会无限创造债务，而债务主要堆在房地产与衍生品上；存量债务只能以毒攻毒，让政府直接创造货币。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-071</div><div class="txt"><p class="bm">主权债务简史<span class="au">徐玲</span></p><p class="one">主权违约从常态变成例外，靠的不是声誉或制裁，而是全球金融系统获得了凌驾于政府之上的结构性权力。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-072</div><div class="txt"><p class="bm">叙事经济学<span class="au">徐玲</span></p><p class="one">叙事是影响宏观的最大非理性因素，同一叙事可以正反两用——美国梦既救过大萧条，也吹过房地产泡沫。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷五 经营与管理<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-073</div><div class="txt"><p class="bm">重新理解企业家精神<span class="au">裴鹏程</span></p><p class="one">理解企业家精神要先理解它不是什么：不是科学决策、不是在给定约束下求最优、不是以利润为唯一目标。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-074</div><div class="txt"><p class="bm">组织的逻辑<span class="au">董鸿英</span></p><p class="one">组织不是问题，而是会制造现实问题的解决方案，理解组织就是理解它时时处处的权衡。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-075</div><div class="txt"><p class="bm">过程经济<span class="au">钱言</span></p><p class="one">在产能过剩、信息高速流动的市场里，唯一无法被复制的是过程，所以销售重点要从最终产出移到生产过程。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-076</div><div class="txt"><p class="bm">认识商业<span class="au">御风而来</span></p><p class="one">创业第一步不是想赚钱，而是想清楚「我想干什么、我能干什么、我该怎么干」，再从最平常的生活里找痛点。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-077</div><div class="txt"><p class="bm">四季酒店经营哲学<span class="au">杨蕾</span></p><p class="one">四季酒店把职责重新定义为「为客人塑造回忆」，于是真正独一无二的是直接接触客人的基层员工，而不是装修。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-078</div><div class="txt"><p class="bm">黑石传<span class="au">本力</span></p><p class="one">黑石的成功不是投资天才的直觉，而是制度：用友好换信任、用信任换信息、用运营创造价值、在危机最深处加投。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-079</div><div class="txt"><p class="bm">资本之王<span class="au">汪恒</span></p><p class="one">PE 不是魔鬼：只要做善意收购并真的改善企业，行业收益就来自价值创造而不是单纯套利。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-080</div><div class="txt"><p class="bm">无限供给<span class="au">哈希</span></p><p class="one">数字产品边际成本趋零，于是定价盯收入最大化、规模由用户增长决定，先发优势与赢家通吃是结构结果而非道德问题。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+</ul></div>
+</section>
+<section class="batch">
+<div class="batch-head"><h2>第三批</h2><span class="tag">TS-081—120</span><span class="rng">40 本</span></div>
+<div class="vol"><h3>卷一 股票与交易<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-081</div><div class="txt"><p class="bm">共同基金常识<span class="au">谭昊</span></p><p class="one">扣费之后多数主动管理跑不过平均，所以理性人应该用最低成本买下整个市场并长期不动；市场有效性的高低，才是主动与被动的真正分界。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-082</div><div class="txt"><p class="bm">金融周期<span class="au">本力</span></p><p class="one">周期用来定位不是用来预测：回报最高的阶段是希望期，靠的是估值扩张；盈利最好的阶段回报反而平庸。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-083</div><div class="txt"><p class="bm">交易的世界<span class="au">钱言</span></p><p class="one">大宗商品交易商卖的不是商品而是位置差，金融化把搬运工变成做市者；全书落在一条极窄的分寸线上——敢冒险，但不碰主流权力的底线。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-084</div><div class="txt"><p class="bm">超越金融<span class="au">谭昊</span></p><p class="one">认识永远残缺、残缺的认识又会改变被认识的对象，所以趋势能自我强化到远离均衡再崩塌，这就是索罗斯的钱从哪里来。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-085</div><div class="txt"><p class="bm">周期与财富<span class="au">李璞</span></p><p class="one">把地租放回模型，就得到一个约 18 年一轮的资产周期；落脚点不是预测点位，而是做收租的人，不做只出卖劳动的人。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-086</div><div class="txt"><p class="bm">资本的游戏<span class="au">哈希</span></p><p class="one">资本运营就是资本与资产的交易：用资本换资产是投资，用资产换资本是融资；产品是小循环，资本是大循环，混了就死。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-087</div><div class="txt"><p class="bm">滚雪球<span class="au">戈小羊</span></p><p class="one">策略是公开的，护城河在人身上：内部记分卡、安全边际、能力圈、浮存金与专注，别人抄不走的是最后那一层。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-088</div><div class="txt"><p class="bm">华尔街教父格雷厄姆传<span class="au">杨蕾</span></p><p class="one">格雷厄姆第一次把投资从内幕消息里拉出来，交给可核验的财报与可计算的价差，而他的性格底座是八岁丧父之后的极度保守。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷二 投资框架<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-089</div><div class="txt"><p class="bm">芒格之道<span class="au">哈希</span></p><p class="one">芒格的成功只有两句自述：走大道，因为大道人少；追求理性。落到投资上就是买真正创造价值的好公司。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-090</div><div class="txt"><p class="bm">富爸爸投资指南<span class="au">时康洁</span></p><p class="one">关键不是买什么，而是你在哪个象限、靠哪种收入活着：富人的支出高，因为支出都变成了资产。</p></div><div class="sc"><b>2.5</b><span>备查</span></div></li>
+<li><div class="no">TS-091</div><div class="txt"><p class="bm">十年轮回<span class="au">徐玲</span></p><p class="one">亚洲金融危机不是黑天鹅，而是上一轮繁荣的结算；防线不是道德，而是外储、健康的金融系统、无赤字无外债和资本管制。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-092</div><div class="txt"><p class="bm">大衰退年代<span class="au">徐玲</span></p><p class="one">资产负债表衰退里，企业目标从利润最大化切成负债最小化，借款人集体消失，只能由政府当最后借款人把钱借出来花掉。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-093</div><div class="txt"><p class="bm">就业、利息与货币通论<span class="au">张斌</span></p><p class="one">凯恩斯不是修上层建筑，而是换掉最初的假设：古典只是特例，需求不足才是一般情况。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-094</div><div class="txt"><p class="bm">商业性质概论<span class="au">施展工作室</span></p><p class="one">坎蒂隆用实战改写了经济学底座：货币是建立在预期之上、服务于需要的工具，财富是能满足欲求的资料，企业家才是繁荣的推动者。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-095</div><div class="txt"><p class="bm">金钱与血脉<span class="au">汪玉姣</span></p><p class="one">侨批用血缘、乡情与世代口碑替代合同，把「信」和「钱」捆在一起寄，做成了一张跨越国界的金融网络。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-096</div><div class="txt"><p class="bm">“错误”的行为<span class="au">汪恒</span></p><p class="one">塞勒用三件事拆掉理性经济人：理性做不到、拥有就高估、钱在心里分格子。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷三 金融体系<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-097</div><div class="txt"><p class="bm">交子<span class="au">王申</span></p><p class="one">交子不是经济发达的必然产物，而是北宋把四川围成货币孤岛的政治副产品，最后变成朝廷只有放没有收的白条。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-098</div><div class="txt"><p class="bm">1931：债务、危机与希特勒的崛起<span class="au">高林</span></p><p class="one">二战不是 1929 大萧条的直产儿，而是 1931 年德国金融危机的产物：紧缩三错，把六百万失业者推向了极右。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-099</div><div class="txt"><p class="bm">全球公共债务<span class="au">张斌</span></p><p class="one">债务不只是借钱而是造钱，所以债务收缩等于购买力与名义收入一起缩；政府必然接过举债接力棒，而债务率高低本身判不了风险。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-100</div><div class="txt"><p class="bm">大国经济学<span class="au">陆铭</span></p><p class="one">中国高增长并不特殊，是城市化、工业化、全球化、市场化四个「化」叠出来的，代价是劳动收入占比低、居民福利增长慢于 GDP。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-101</div><div class="txt"><p class="bm">中央帝国的财政密码<span class="au">良舟工作室</span></p><p class="one">决定帝国何时崩溃的是一张财政收支表：三根支柱撑不住两个黑洞，就进入加税、民变、滥发货币的加速循环。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-102</div><div class="txt"><p class="bm">罗斯柴尔德家族（下）<span class="au">刘怡</span></p><p class="one">罗斯柴尔德的辉煌下面有两道裂缝：族长制失效与主业萎缩，转向铁路矿业又从中间商变成要垫自己现金的股东。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-103</div><div class="txt"><p class="bm">富国陷阱<span class="au">徐玲</span></p><p class="one">发达国家教科书让别人别做的那些事——高关税、补贴、国家队下场——恰恰是它们自己当年做过的事，富国在踢掉梯子。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-104</div><div class="txt"><p class="bm">信任<span class="au">朱步冲</span></p><p class="one">支撑经济与社会的不只是契约，而是信任；衡量它的尺子叫社会资本，即超越血缘亲属、自发结社的能力。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷四 财经与大国<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-105</div><div class="txt"><p class="bm">〈凡尔赛和约〉的经济后果<span class="au">青年维也纳</span></p><p class="one">凡尔赛和约的错不在道德而在会计与产能：赔款超过支付能力、把生产机器当赔款拆走，最后连私有产权这条底线也拆了。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-106</div><div class="txt"><p class="bm">广州贸易<span class="au">王雨</span></p><p class="one">广州体制不是闭关锁国的腐败象征，而是一套精密有效的三方博弈；它崩，不是因为腐败，而是因为无法对新的贸易复杂度做自我调整。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-107</div><div class="txt"><p class="bm">朝贡贸易与仗剑经商<span class="au">萌露</span></p><p class="one">中西的差别不在开不开海，而在贸易的两套底层逻辑：西方的仗剑经商，对中国的朝贡贸易。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-108</div><div class="txt"><p class="bm">四万万顾客<span class="au">邓一丁</span></p><p class="one">民国的商业不是适者生存的竞技场，而是一张先把人托住的安全网：买家极度保守，卖家先做关系。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-109</div><div class="txt"><p class="bm">秦汉史讲义<span class="au">聂辉华</span></p><p class="one">两千年帝制是一场委托-代理问题的连续求解：周制靠打包委托压低监督成本，秦制靠取消中间层赢下战争。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-110</div><div class="txt"><p class="bm">政治发展的经济分析<span class="au">苗博特</span></p><p class="one">民主不是价值观的胜利，而是权贵在革命威胁下做出的可信承诺：把此刻的事实权力换成永久的法定权力。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-111</div><div class="txt"><p class="bm">GDP究竟是个什么玩意儿<span class="au">徐玲</span></p><p class="one">GDP 不是中立的统计常识，而是为打仗造出来的武器，战后被当成发展成绩单，冷战时又变成统计战争的主炮。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-112</div><div class="txt"><p class="bm">金钱暗流<span class="au">回响工作室</span></p><p class="one">美国政治的暗面不是行贿，而是一条工业化生产线：用慈善壳聚钱，先种观念、再做政策、最后包装成「人民的呼声」。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷五 经营与管理<span class="cnt">8 本</span></h3><ul class="list">
+<li><div class="no">TS-113</div><div class="txt"><p class="bm">战略历程<span class="au">徐玲</span></p><p class="one">战略这头大象被十派各摸到一块，答案不是选一派，而是让学习过程与战略互相指导。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-114</div><div class="txt"><p class="bm">第五项修炼<span class="au">御风而来</span></p><p class="one">人天生有学习热情，是只认 KPI、强调服从的管理体系把它磨掉了；五项修炼的核心是系统思考。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-115</div><div class="txt"><p class="bm">卓有成效的管理者<span class="au">徐玲</span></p><p class="one">管理者天生做不好，因为他是组织的囚徒；卓有成效是五种必须学会的习惯，不是天赋。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-116</div><div class="txt"><p class="bm">从优秀到卓越<span class="au">徐玲</span></p><p class="one">从优秀到卓越只有三件事同时成立：第五级经理人、刺猬理念、飞轮。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-117</div><div class="txt"><p class="bm">丰田模式<span class="au">徐玲</span></p><p class="one">精益的本义是去掉步骤之间那 90% 的等待与搬运，而工具只有在员工有能力、有意愿、有支援的文化里才转得动。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-118</div><div class="txt"><p class="bm">指标陷阱<span class="au">徐玲</span></p><p class="one">指标一旦从工具变成信仰就必然被做手脚：任何用于控制的指标都不可靠。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-119</div><div class="txt"><p class="bm">好战略，坏战略2<span class="au">钱言</span></p><p class="one">战略不是目标而是一道题：先找到那段最难也最要命的「症结」，再用互相加强的连贯行动去打。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-120</div><div class="txt"><p class="bm">团队协作的五大障碍<span class="au">广行</span></p><p class="one">团队协作是一条次序不可跳跃的链条：没有信任就不敢冲突，不敢冲突就没有共识，没有共识就没人担责。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+</ul></div>
+</section>
+<section class="batch">
+<div class="batch-head"><h2>第四批</h2><span class="tag">TS-121—200</span><span class="rng">80 本</span></div>
+<div class="vol"><h3>卷一 华尔街与交易<span class="cnt">16 本</span></h3><ul class="list">
+<li><div class="no">TS-121</div><div class="txt"><p class="bm">大空头<span class="au">小云</span></p><p class="one">次贷危机里少数人靠看穿结构性错误赚到大钱，而多数人不是没看见，是不敢相信自己看见的。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-122</div><div class="txt"><p class="bm">说谎者的扑克牌<span class="au">汪恒</span></p><p class="one">华尔街的强大秘诀是精心开发产品、设计玩法、紧跟政策、不断创新，而过度的创新也为二十年后的危机埋下种子。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-123</div><div class="txt"><p class="bm">宽客人生<span class="au">小云</span></p><p class="one">宽客用数学与编程解决金融问题，但物理学的方法能不能搬到市场，取决于你承认不承认「人的部分」算不进去。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-124</div><div class="txt"><p class="bm">门口的野蛮人<span class="au">小云</span></p><p class="one">KKR 用 310 亿美元买下雷诺兹-纳贝斯克，把杠杆收购的贪婪、算计与人性摊在同一张桌上。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-125</div><div class="txt"><p class="bm">索罗斯传<span class="au">洋洋</span></p><p class="one">索罗斯是金融家也是哲学家，反身性既是他赚钱的方法，也是他看世界的框架。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-126</div><div class="txt"><p class="bm">随机漫步的傻瓜<span class="au">张凯</span></p><p class="one">把随机性当主角：很多「本事」只是运气，很多「灾难」只是概率还没有走完。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-127</div><div class="txt"><p class="bm">垃圾债券之王<span class="au">小云</span></p><p class="one">米尔肯用垃圾债券给没有评级的企业开了一扇融资的门，也把风险卖给了最后接盘的人。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-128</div><div class="txt"><p class="bm">高盛帝国<span class="au">戈小羊</span></p><p class="one">高盛的秘密不是某个天才，而是把合伙人文化、客户关系与风险控制做成一套能代代复制的制度。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-129</div><div class="txt"><p class="bm">伟大的博弈<span class="au">小云</span></p><p class="one">华尔街三百年不是阴谋史，而是一部融资需求与制度演化互相追赶的历史。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-130</div><div class="txt"><p class="bm">骗局：美国商业欺诈简史<span class="au">徐玲</span></p><p class="one">一部美国商业史，就是骗术大师与监管规则互相博弈、共同演化的历史。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-131</div><div class="txt"><p class="bm">光荣与梦想1：大萧条<span class="au">张凯</span></p><p class="one">大萧条真正改写的不是数字，而是人心与政治：经济崩了之后，一个国家的性格也跟着变了。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-132</div><div class="txt"><p class="bm">银元时代生活史<span class="au">贾行家</span></p><p class="one">用银元的购买力记民国上海的物价与生计，个人记忆因此成了一部可触摸的城市经济史。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-133</div><div class="txt"><p class="bm">还原真实的美联储<span class="au">小云</span></p><p class="one">美联储不是神秘的黑箱，而是被设立背景、政策目标与组织架构共同塑造出来的一套可解释的机构。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-134</div><div class="txt"><p class="bm">管理美元<span class="au">小云</span></p><p class="one">广场协议不是美国单方面的碾压，而是大国在失衡中反复谈判出来的一次共同管理。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-135</div><div class="txt"><p class="bm">富爸爸穷爸爸<span class="au">张凯</span></p><p class="one">富人和穷人的差别不在收入高低，而在对资产与负债的定义：穷人买负债，富人买资产。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-136</div><div class="txt"><p class="bm">生活中的金融学<span class="au">哈希</span></p><p class="one">金融学的用处不在教你赚钱，而在教你用金融的视角重新看人生里的每一个取舍。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷二 投资·理财·经济常识<span class="cnt">16 本</span></h3><ul class="list">
+<li><div class="no">TS-137</div><div class="txt"><p class="bm">财富的起源<span class="au">徐玲</span></p><p class="one">财富从哪来，主流经济学解释不了，答案在复杂经济学：经济是演化系统，不是均衡机器。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-138</div><div class="txt"><p class="bm">长期主义<span class="au">哈希</span></p><p class="one">长期主义不是喊口号，而是把短期业绩与长期健康同时做到的一整套具体管理动作。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-139</div><div class="txt"><p class="bm">巴比伦最富有的人<span class="au">常一</span></p><p class="one">巴比伦的致富之道简单到不像秘诀：先把收入的十分之一留下来，再让钱替你工作。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-140</div><div class="txt"><p class="bm">财务自由之路<span class="au">炎小宁</span></p><p class="one">财务自由的第一步不是投资，而是换掉你对金钱、责任与风险的态度。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-141</div><div class="txt"><p class="bm">小狗钱钱<span class="au">胡蓉</span></p><p class="one">教孩子理财不是教知识，而是养习惯：让钱变成一只会下金蛋的鹅。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-142</div><div class="txt"><p class="bm">老龄化的老虎<span class="au">李璞</span></p><p class="one">韩国的退休困境是一面镜子：老龄化不是养老金问题，而是整个社会契约的重写。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-143</div><div class="txt"><p class="bm">老年金融学<span class="au">哈希</span></p><p class="one">老年金融学把「资产寿命」与「健康寿命」并列：活得久还不够，还要不愁没钱花。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-144</div><div class="txt"><p class="bm">一课经济学<span class="au">王海</span></p><p class="one">经济学第一课是「看得见的与看不见的」：任何政策都要把它被忽略的代价算进去。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-145</div><div class="txt"><p class="bm">魔鬼经济学2<span class="au">徐玲</span></p><p class="one">用数据破直觉：看似因果的事情多半是激励在起作用，看似无关的变量常常才是真凶。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-146</div><div class="txt"><p class="bm">卧底经济学4：世界经济运行的真相<span class="au">孟佳</span></p><p class="one">宏观经济学两大流派的争论，其实是同一组基本问题的两种回答。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-147</div><div class="txt"><p class="bm">好的经济学<span class="au">徐玲</span></p><p class="one">好的经济学不急着给结论，而是给方法：用可信的证据回答移民、贸易、增长这些大问题。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-148</div><div class="txt"><p class="bm">贫穷的本质<span class="au">徐玲</span></p><p class="one">穷不是懒惰或不理性，而是穷人在极端约束下做出了合理选择，所以扶贫要改约束，不是改人。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-149</div><div class="txt"><p class="bm">逃离不平等<span class="au">苗博特</span></p><p class="one">社会进步一边提高福利，一边加深不平等，因为健康与财富的增益从来不是均匀分配的。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-150</div><div class="txt"><p class="bm">规模<span class="au">李南南</span></p><p class="one">万事万物都受规模法则约束：城市、公司、生物的增长服从同一套数学，也撞上同一个天花板。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-151</div><div class="txt"><p class="bm">增长的悖论<span class="au">徐玲</span></p><p class="one">增长的核心争议是谁在真正创造价值：谁出力多却拿钱少，谁出力少却多吃多占。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-152</div><div class="txt"><p class="bm">数字黄金：比特币鲜为人知的故事<span class="au">良舟工作室</span></p><p class="one">比特币的故事不是技术故事，而是一群边缘人把一种新东西从零做到被世界承认的过程。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷三 货币·贸易·世界史<span class="cnt">16 本</span></h3><ul class="list">
+<li><div class="no">TS-153</div><div class="txt"><p class="bm">郁金香热<span class="au">朱步冲</span></p><p class="one">郁金香泡沫是人类第一次集体癫狂的标本：在永远看涨的情绪里，连常识都会被抵押出去。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-154</div><div class="txt"><p class="bm">白银帝国<span class="au">Hi-Finance</span></p><p class="one">白银是串起中国千年兴衰的那根线，银本位的选择决定了帝国的财政、贸易与命运。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-155</div><div class="txt"><p class="bm">白银资本<span class="au">徐玲</span></p><p class="one">白银资本推翻欧洲中心论：地理大发现之后世界白银的一半流向中国，全球经济重心一直在东亚。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-156</div><div class="txt"><p class="bm">中国货币史<span class="au">贾行家</span></p><p class="one">货币史不是钱币学，只有把币制、物价与社会经济放在一起看，才看得懂中国。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-157</div><div class="txt"><p class="bm">凯恩斯传<span class="au">刘怡</span></p><p class="one">凯恩斯不是天生的经济学家，他的理论是在一次次现实挫败与政策碰壁里长出来的。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-158</div><div class="txt"><p class="bm">哈耶克评传<span class="au">张斌</span></p><p class="one">那些最受欢迎的宏观观点往往只满足情绪，听起来过瘾，拿来当投资指南就会误导你。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-159</div><div class="txt"><p class="bm">东印度公司<span class="au">裴鹏程</span></p><p class="one">东印度公司是人类第一个股份公司，也是「商业如何借国家之手变成帝国」的样本。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-160</div><div class="txt"><p class="bm">海上丝绸之路<span class="au">裴鹏程</span></p><p class="one">海上丝绸之路不是一条线，而是一张由季风、航海技术与商品串起来的文明网络。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-161</div><div class="txt"><p class="bm">清朝内争与鸦片战争<span class="au">曲飞工作室</span></p><p class="one">鸦片战争的深层原因不是实力差距，而是清朝决策层始终被两派拉扯，从来拿不出统一而科学的应对策略。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-162</div><div class="txt"><p class="bm">全球化与国家竞争<span class="au">裴鹏程</span></p><p class="one">新兴经济体的崛起与停滞，要看它在全球分工里被安排在哪一环，以及有没有能力往上爬。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-163</div><div class="txt"><p class="bm">世界秩序<span class="au">林走</span></p><p class="one">世界秩序不是一套规则，而是几种互不承认的地区秩序观在碰撞，理解对方的历史才谈得上共存。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-164</div><div class="txt"><p class="bm">论中国<span class="au">徐长安</span></p><p class="one">基辛格用四十年的对话记录说明：中国的战略思维是耐心、均势与「不战而屈人之兵」。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-165</div><div class="txt"><p class="bm">李光耀观天下<span class="au">徐长安</span></p><p class="one">李光耀的判断不带意识形态：国家能不能成，看它有没有一个能干的政府和对现实的诚实。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-166</div><div class="txt"><p class="bm">大分流：欧洲、中国及现代世界经济的发展<span class="au">大象</span></p><p class="one">大分流不是文化或制度的必然，而是煤、殖民地与新大陆资源这些偶然条件在欧洲凑齐了。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-167</div><div class="txt"><p class="bm">枪炮、病菌与钢铁<span class="au">曲飞工作室</span></p><p class="one">枪炮、病菌与钢铁：文明之间的差距来自地理与物产，而不是人种的聪明程度。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-168</div><div class="txt"><p class="bm">剧变<span class="au">刘玮</span></p><p class="one">国家危机与个人危机可以用同一套方法应对：先承认现实，再划清界线，最后选择性改变。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷四 中国经济与产业<span class="cnt">16 本</span></h3><ul class="list">
+<li><div class="no">TS-169</div><div class="txt"><p class="bm">大国大城<span class="au">陆铭</span></p><p class="one">大国大城：人口向少数区域集聚是普遍规律，真正的平衡是让人自由流动，而不是把资源均匀撒开。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-170</div><div class="txt"><p class="bm">从工业化到城市化<span class="au">哈希</span></p><p class="one">中国过去四十年靠工业化主导增长，未来三十年要靠城市化，这是同一逻辑的下一段。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-171</div><div class="txt"><p class="bm">伟大的中国工业革命<span class="au">苗博特</span></p><p class="one">中国能在改革开放后引爆工业革命，靠的是把市场一层一层「创造」出来，而不是照搬教科书。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-172</div><div class="txt"><p class="bm">芯片战争<span class="au">陈章鱼</span></p><p class="one">芯片战争的本质不是技术战，而是谁掌握整条产业链的关键节点与生态。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-173</div><div class="txt"><p class="bm">失去的制造业<span class="au">徐玲</span></p><p class="one">日本电子业的衰落不是技术不行，而是把「品质」做到极致，却错过了「架构」的变化。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-174</div><div class="txt"><p class="bm">大国光伏<span class="au">刘家琦</span></p><p class="one">中国光伏十年成本降九成、拿下三大世界第一，却仍在周期里大起大落——王牌制造业也有它的诅咒。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-175</div><div class="txt"><p class="bm">供应链大发现<span class="au">田牧歌</span></p><p class="one">供应链是改变人类生活方式的复杂系统，理解它的复杂度，才理解得了现代商业的风险。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-176</div><div class="txt"><p class="bm">供应链攻防战<span class="au">钱言</span></p><p class="one">脱钩断链没有让供应链消失，而是让它变得更长、更绕、更政治化，攻防在每一环同时发生。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-177</div><div class="txt"><p class="bm">从农业1.0到农业4.0<span class="au">裴鹏程</span></p><p class="one">农业从 1.0 到 4.0，本质是从「糊口」到「生态加社会化」的价值重估，中国的出路在后者。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-178</div><div class="txt"><p class="bm">制造消费者<span class="au">杨蕾</span></p><p class="one">消费社会不是人天生的欲望，而是 19 世纪的商业用百货、广告与品牌一步步制造出来的。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-179</div><div class="txt"><p class="bm">数字经济与数字货币<span class="au">哈希</span></p><p class="one">数字人民币不是支付工具的升级，而是货币主权、清算权与数据权的一次重排。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-180</div><div class="txt"><p class="bm">区块链的真正商机<span class="au">哈希</span></p><p class="one">区块链的真正商机不在炒币，而在重设业务关系、让流动性差的资产变现。</p></div><div class="sc"><b>2.5</b><span>备查</span></div></li>
+<li><div class="no">TS-181</div><div class="txt"><p class="bm">游山西 话晋商<span class="au">许敬</span></p><p class="one">晋商用票号、会馆与身股把信用做成跨地域的制度，衰落则因为没跟上现代银行与制度变迁。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-182</div><div class="txt"><p class="bm">汉代农业<span class="au">卞恒沁</span></p><p class="one">汉代农业的兴衰背后是土地与人口政策的社会动力，中国的小农经济从那时起就被制度塑造。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-183</div><div class="txt"><p class="bm">大出海(上)<span class="au">方希</span></p><p class="one">中国大出海不是把货卖出去，而是把产能、组织与文化一起搬出去，第一道坎是选址与合规。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-184</div><div class="txt"><p class="bm">大出海(下)<span class="au">方希</span></p><p class="one">出海最硬的一道坎是法律与税务差异，事后追认的策略会把前期投入一次清零。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+</ul></div>
+<div class="vol"><h3>卷五 管理与组织<span class="cnt">16 本</span></h3><ul class="list">
+<li><div class="no">TS-185</div><div class="txt"><p class="bm">德鲁克管理思想精要<span class="au">伟萍</span></p><p class="one">德鲁克一生只问一个问题：管理如何让知识工作者产生成果，答案分管理、个人与社会三层。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-186</div><div class="txt"><p class="bm">管理的实践<span class="au">徐玲</span></p><p class="one">德鲁克第一次把管理变成一门学科：企业的目的是创造顾客，管理是实践而不是知识。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-187</div><div class="txt"><p class="bm">创新与企业家精神<span class="au">管理百年工作室</span></p><p class="one">创新有七个可辨识的来源，而企业家精神是把这些来源变成系统动作的能力。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-188</div><div class="txt"><p class="bm">竞争优势<span class="au">李方圆</span></p><p class="one">竞争优势不只看策略，而要看全链路：从评估竞争格局、找到优势，到与对手博弈。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-189</div><div class="txt"><p class="bm">基业长青<span class="au">白洁</span></p><p class="one">基业长青的公司靠的不是伟大构想，而是保存核心、刺激进步的造钟机制。</p></div><div class="sc"><b>4.5</b><span>必读</span></div></li>
+<li><div class="no">TS-190</div><div class="txt"><p class="bm">活法<span class="au">成甲</span></p><p class="one">稻盛和夫的活法是把工作放在「磨炼心性」的位置上：工作即修行，利他即经营。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-191</div><div class="txt"><p class="bm">干法<span class="au">钱婧</span></p><p class="one">干法回答的是职场新人的真问题：开局不利怎么办、如何找到喜欢的工作、如何不内耗。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-192</div><div class="txt"><p class="bm">阿米巴经营<span class="au">陈伟</span></p><p class="one">阿米巴把公司切成能独立核算的小集体，让每一个员工都成为经营者。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-193</div><div class="txt"><p class="bm">杰克·韦尔奇自传<span class="au">徐玲</span></p><p class="one">韦尔奇的秘诀不是战略，而是「数一数二」的取舍、无边界组织，以及对人的那股狠劲。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-194</div><div class="txt"><p class="bm">谁说大象不能跳舞<span class="au">徐玲</span></p><p class="one">郭士纳让大象跳舞的办法是先止血、再改文化：IBM 卖的不是产品，是客户的信任。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-195</div><div class="txt"><p class="bm">只有偏执狂才能生存<span class="au">陈琛</span></p><p class="one">只有偏执狂才能生存：战略转折点来临时，最先死的是看不见变化的人。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-196</div><div class="txt"><p class="bm">高绩效教练<span class="au">广行</span></p><p class="one">高绩效教练不教答案，而是用提问让对方自己找到答案，从而释放潜能。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-197</div><div class="txt"><p class="bm">系统之美<span class="au">徐玲</span></p><p class="one">系统之美：复杂问题都源于系统结构，看见反馈回路与延迟，才找得到杠杆点。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+<li><div class="no">TS-198</div><div class="txt"><p class="bm">系统思考<span class="au">王娴雅</span></p><p class="one">系统思考用循环图代替线性因果：问题很少是某个人造成的，而是结构在自我强化。</p></div><div class="sc"><b>3.5</b><span>选读</span></div></li>
+<li><div class="no">TS-199</div><div class="txt"><p class="bm">商业的本质<span class="au">王其</span></p><p class="one">商业的本质回到三件事：增长、领导力与坦诚的规则，其余都是方法。</p></div><div class="sc"><b>3.0</b><span>选读</span></div></li>
+<li><div class="no">TS-200</div><div class="txt"><p class="bm">创业维艰<span class="au">徐玲</span></p><p class="one">创业维艰：创业没有容易的决定，只有「哪个更不坏」的决定，而 CEO 的职责是承担这份孤独。</p></div><div class="sc"><b>4.0</b><span>精读</span></div></li>
+</ul></div>
+</section>
+
+<footer>听书线 TS-001—200 ｜ 四批 17 卷 ｜ 评分版 v1.0 ｜ 2026-12-11</footer>
+</div>
+</body>
+</html>
