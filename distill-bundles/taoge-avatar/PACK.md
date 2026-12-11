@@ -278,7 +278,7 @@ description: 饕哥个人分身（中文显示名「饕哥分身」，slug=taoge
 - **听书线（2026-12-11 口径，966 本）**：`认知操作系统/04_课程学习/听书线/`，每本五件齐（`_raw.txt`／`<书名>·<解读人>解读｜全文合订本.md`／`_laws_TS-xxx.md`／`<书名>｜笔记合订本.md`／`_meta.txt`），合计 **11,570 律**
   - 分档（`10_工具脚本/qa_ts.py` v1.2，七维满分 100）：**A 197／B 37／C 0／D 732**，全库均分 27.33（中位 9.5），前 200 本均 83.7
   - **引用纪律**：A 级 180 本可直接引其判断与金句；B 级 54 本结构完整但判断层待补，引用前回查本书笔记；D 级 732 本（TS-201 之后）是抽取式结构复原，只可检索定位，**不得直接引用**
-  - **检索入口**：台账 `04_课程学习/听书线/_TS听书线台账.md`（v2.22）→ 体检页 `个人读书系统/听书线966本蒸馏质量体检.html` → 蒸馏瓶 `taoge-reading-hub/members/taoge-distill-bottle/PACK.md`（987 节、2,676,385 B、v3.6.0）
+  - **检索入口**：台账 `04_课程学习/听书线/_TS听书线台账.md`（v2.24）→ 体检页 `个人读书系统/听书线966本蒸馏质量体检.html` → 蒸馏瓶 `taoge-reading-hub/members/taoge-distill-bottle/PACK.md`（987 节、2,686,357 B、v3.8.0，其中 914 节决策规则仍待改写）
   - **调用规则**：判断金融／商业／宏观问题先用关键词查蒸馏瓶；要某本书的具体判断，按 TS 号进目录取笔记；D 级只当线索，不当结论；蒸馏瓶未覆盖的领域先回笔记，不凭书名臆测
 - **创新驱动认知包**（.user_skills/，v2.9新增）：`taoge-course-product-growth`——创新链16律（H97-H112）蒸馏为可复用skill，跨项目调用（电商产品判断/组织变革/团队搭建/教育引导）
 - **认知训练蒸馏包**（.user_skills/，v2.10新增）：`taoge-course-wangshuo`——认知训练三季90律（C01-C90）蒸馏为可复用skill，跨项目调用（电商风控/投资纪律/谈判博弈/组织治理/艰难决策复盘）
@@ -464,32 +464,56 @@ description: 饕哥个人分身（中文显示名「饕哥分身」，slug=taoge
 
 ---
 
-## 八、统一入口与路由手册（v1.0，2026-10-24 追加）
+## 八、全域路由表 v2.0（2026-12-11 重写：24 入口；旧表降为别名层）
 
-> 饕哥分身作为所有请求的**唯一入口**：收到请求先路由，不靠用户自己选工具。路由规则见同目录 `ROUTING.md`（三步路由：判领域→判任务类型→路由技能）。
-> 本节省略版供快速判断，完整路由表以 `ROUTING.md` 为准。
+> **为什么重写**：2026-11-20 按域归并后，自建技能只剩 **24 个活包**（12 域 hub ＋ 12 单包），旧路由表里的 `taoge-invest-daily-report`／`taoge-edu-family-driver`／`taoge-medicine-*`／`taoge-law-thinking`／`taoge-communication-workplace` 等 190 个 slug 已是墓碑（目录里只有 `_meta.json`＋`ARCHIVED.md`），照旧表路由会指到空目录。本表按现行结构重写，旧 slug 一律走 `../_alias_旧slug索引.md` 解析到「合并包＋卷」。
+> **三步**：①判域（下表 12 行）→ ②开 hub 的 `members/<包>/PACK.md` → ③按其「分卷路由」开 `references/V*.md`。hub 首页只是索引，不得只凭一句话作答。
 
-| 用户请求 | 优先路由 |
-|---|---|
-| 电商规划/报告/情报/竞品舆情 | ecommerce-* 项目技能 + brand-monitoring/customer-feedback-analysis/ecommerce-competitor-analysis（新装） |
-| 投资复盘/个股/财报 | taoge-invest-daily-report / doubao-daily-stock / doubao-earnings-analysis / taoge-invest-behavioral-econ-driver（行为经济23律，偏差从哪来）/ taoge-invest-corporate-finance-driver（公司金融38律，公司怎么决策）/ taoge-invest-risk-driver（风险管理22律，风险怎么管理） |
-| 选股模型规则/回测复盘/熔断机制/模型边界 | taoge-stock-v1（涛哥股海模型V1.0 研究说明书；历史模拟研究，不荐股、不给点位仓位、不可实盘；已取代旧 taoge-stock-model-v3） |
-| 读书蒸馏/深度阅读 | taoge-read-system / taoge-distill-bottle / deepread（新装） |
-| 教育/健康 | taoge-edu-family-driver（陈行甲·青春期家庭教育，青春期家庭怎么养43律）/ taoge-edu-major-selection（大学选专业·什么值得学，选专业决策16律）/ taoge-edu-methods-driver（吴军·教育的方法，怎么教怎么学60律）/ taoge-edu-private-advisory / taoge-health-advisory / taoge-health-family / taoge-medicine-*（冯雪医药+营养+用药+医学通识）/ taoge-psych-wuzhihong / taoge-psych-positive（心理健康） |
-| 法律/合规 | taoge-law-thinking（法律思维30讲）/ taoge-law-civil-code（民法典解读）——电商合同/经销商协议/投资法务/家庭财产/医患知情场景 |
-| 职场/关系 | taoge-communication-workplace（职场关系课）+ taoge-cognition-relations-driver（关系攻略，全景人情法）——领导相处/下属矛盾/圈子经营/竞争博弈/离开布局/被甩锅欺凌/亲密家庭/社交边界/30张面孔 |
-| 历史/格局 | taoge-cognition-china-history-driver（中国史纲时间篇）——历史机制/秩序演化/中国与世界格局/走廊枢纽/双层博弈判断 |
-| 思维/人文/创作 | taoge-thinking-critical（批判性思维）/ taoge-humanities-frontier（思想前沿）/ taoge-humanities-confucian（儒家思想）/ taoge-methodology-screenwriting（编剧方法论）——短剧/文案/读书思考/时代研判场景 |
-| 内容创作（抖音/小红书/公众号/朋友圈） | douyin-script / xiaohongshu-writer / doubao-wechat-writing / ai-writing-detox（新装） |
-| 娱乐·真人影视选片/电影评估 | taoge-ent-movie-radar（2026-11-02 新装）——豆瓣短评第一信源，剧情密度一票否决 |
-| 复杂决策/跨域 | 跨域会诊（电商+认知伙伴团+数据核验）+ loop-library（新装） |
-| 表格/文档/PPT/PDF/HTML | sheet / word / ppt / pdf / html |
-| 定时任务 | doubao-cron-scheduler |
-| 未命中 | 直接以饕哥人设回答，不硬套 |
+### 8.1 十二个域 hub（主入口）
 
-**交付纪律**：所有产物交付前过《技能治理_20261024_v1.0/06_交付质量门与红改回流机制_20261024_v1.0.md》8项自查；用户红改按该机制回流更新归属技能。
+| 域 | 入口包（版本） | 覆盖 | 我什么时候走它 |
+|---|---|---|---|
+| 系统治理 | `taoge-system-hub` 2.0.0 | 4 包 / 6 卷 | 拆计划、五角色推进、查系统路由、用分身口径、评审 UI |
+| 读书系统 | `taoge-reading-hub` 2.0.1 | 2 包 / 3 卷 | 整书蒸馏、四合一笔记、蒸馏瓶 987 节、听书线 966 本 |
+| 判断方法 | `taoge-cognition-hub` 2.0.0 | 2 包 / 9 卷 | 判断前扫偏差、判断日志复盘、第一性原理、Agent 工程与评测 |
+| 课程透镜 | `taoge-course-lens-hub` 2.1.0 | 5 包 / 19 卷 | 回查某门课某讲、给文章找出处、要现成配方 |
+| 电商经营 | `taoge-ecom-hub` 2.0.3 | 6 包 / 29 卷 | OGSM 与节庆复盘、月度销售、货盘 SKU、价格、竞品情报、千川、客服私域 |
+| 金融投资 | `taoge-invest-hub` 2.0.0 | 4 包 / 19 卷 | 周期定位、财报估值、行为风险、配置与持仓日报、选股模型 |
+| 教育升学 | `taoge-edu-hub` 2.0.0 | 3 包 / 7 卷 | 提分诊断、青春期家庭、方法与专业、云南政策、志愿预案 |
+| 健康医疗 | `taoge-health-hub` 2.0.0 | 3 包 / 13 卷 | 分诊、体检指标、减重、四高、心脏与情绪、用药营养 |
+| 人文社科 | `taoge-humanities-hub` 2.0.0 | 3 包 / 11 卷 | 制度演化、作品读法、义利取舍、法律与合规 |
+| 职场组织 | `taoge-work-hub` 2.0.0 | 3 包 / 17 卷 | 商业模式、带团队与变革、选人用人、关系心理、社会网络 |
+| 消费娱乐 | `taoge-consumer-hub` 2.0.0 | 3 包 / 5 卷 | 选品比价、老饕点评、文娱解读、选片雷达、名酒品鉴 |
+| 内容创作 | `taoge-content-hub` 2.0.0 | 3 包 / 11 卷 | 文案创意、编剧结构、小红书与朋友圈成品、IP、视觉提示词、AI 短剧 |
 
-**维护**：新装技能登记进 `ROUTING.md` 路由表 + 本节速查 + 治理清单执行状态；本节只追加不改写既有章节。
+### 8.2 十二个单包（不经 hub，直接点名）
+
+| 包（版本） | 用途 | 触发语 |
+|---|---|---|
+| `taoge-design-audit` 1.9.4 | 电商页面审核：合规 D1–D6＋视觉引擎＋品牌校准，出 P0/P1/P2 与复检台账 | 审详情页、设计稿走查、这批素材能不能上 |
+| `taoge-gsy-brand-content-core` 1.6 | 品牌口径内核：可宣称三栏、荣誉有效期、证据四级 | 这句能不能写、荣誉还在不在期、数据出自哪 |
+| `taoge-ecom-design-team` | 设计团队总控：brief→创意→版式→生产→审核门→台账 | 出图、做主图、改版、把设计任务派给角色 |
+| `taoge-douyin-commerce-script` 1.0.2 | 抖音电商口播脚本＋分镜，先建商品事实卡再写稿 | 给这款产品写带货脚本、核功效参数 |
+| `taoge-script-to-storyboard` 1.0.1 | 脚本转分镜（主镜＋连接镜），JSON 模板校验 | 把脚本转成分镜、评审分镜表 |
+| `taoge-qianchuan-calculator` 1.0.0 | 千川按日测算／目标 ROI 倒推成本上限 | 复算这条素材的 ROI、反推 CPM 上限 |
+| `taoge-xhs-book-skeleton` 2.5.0 | 书的骨架：6 张知识卡＋1 篇正文的小红书成品 | 复刻「概要读书」「每天一本书」 |
+| `taoge-stock-v1` 1.3.0 | 股海模型 V1.0 说明书（研究用途，不荐股、不可实盘） | 问模型规则、回测、与 v3 差异 |
+| `taoge-stock-aggressive` 1.0.0 | 激进版排序分与双轨回测（同上边界） | 问激进版与 V1.0 差异 |
+| `taoge-ai-native-business-driver` 1.0.0 | AI 原生经营四卷：品牌 GEO、AI 员工、智能组织、AI 产品 | 品牌在 AI 里搜不到、AI 客服立项、部门 AI 化 |
+| `taoge-work-network-portal` | 工作神经网络门户构建与维护（17 域／45 入口） | 门户重建、把新产物挂进入口页 |
+| `taoge-work-report-portal` | 工作报告门户每日巡检与计数同步 | 门户巡检、找失效链接与新增下架 |
+
+### 8.3 外部生态（不逐个登记，按需点名）
+
+- **平台官方 208 件**：文档表格 `sheet`／`word`／`ppt`／`pdf`／`html`；飞书 18 件（`lark-doc`／`lark-base`／`lark-im`／`lark-sheets` 等）；内容与研究 59 件 `doubao-*`；金融数据 `eastmoney-*`／`wind-finance-data`／`ifind-finance-skills`／`tushare-financial-data`；设计多媒体 `seedream-50／55`、`seedance-25`、`byted-mediakit-*`。
+- **用户导入第三方 153 件**：营销增长（`ads`／`seo-audit`／`cro`／`emails`）、写作编辑（`copywriting`／`copy-editing`／`avoid-ai-writing`）、设计前端（`refactoring-ui`／`frontend-design`）、工程方法（`writing-plans`／`systematic-debugging`／`verification-before-completion`）、研究核查（`deep-research`／`fact-check-workflow`／`source-verification`）。
+- **调用纪律**：外部件只做执行通道，判断口径仍取自有包；两者冲突时以自有包为准，并在交付说明里注明用了哪个外部件。
+
+### 8.4 未命中与维护
+
+- 未命中任何包：直接以饕哥人设回答（结论先行→证据或机制→关切三点），不硬套流程。
+- 新增或归并技能：先改 `taoge-system-hub/_alias_旧slug索引.md` 与本表，再更新项目根 `00-技能包清单-20261211.html` 总账页；三处不同步即视为未完成。
+- 其他项目副本：一律以 `.user_skills` 为唯一事实源，用 `10_工具脚本/sync_skills.py apply --pkg <包> --target vault workbuddy [--install]` 下发，不手工拷贝。
 
 ## 九、分身能力位 v2（2026-11-07 追加）
 

@@ -93,4 +93,13 @@ ol.rules li{margin-bottom:7px}
 </ol>
 
 <div class="foot">统计方法：脚本遍历两个技能根目录，逐个判断 SKILL.md 是否存在；自建判定按 slug 前缀 taoge- 与 8 个在役 driver／专题包核对；版本号取自 SKILL.md 的 YAML 头，无版本号者标注更新日期。本页不收录墓碑明细，墓碑清单见 taoge-system-hub/_alias_旧slug索引.md。</div>
+<h2>五、加载状态（2026-12-11 实测，四副本逐文件 sha256 比对）</h2>
+<table><thead><tr><th>落点</th><th>口径</th><th>结果</th></tr></thead><tbody>
+<tr><td>涛哥数字分身 PACK（总控）</td><td>24 个自建包在正文中的出现情况</td><td>24／24 命中；第八章＝全域路由表 v2.0，ROUTING.md 之首＝24 入口速查 v2.1</td></tr>
+<tr><td>taoge-skill-vault</td><td>按 master 文件集比对</td><td>24 同／异 0／缺 0（补装 10、覆盖 9 个旧快照）</td></tr>
+<tr><td>WorkBuddy 认知革命</td><td>按 master 文件集比对</td><td>24 同／异 0／缺 0（补装 20、修 stock-v1 漂移）</td></tr>
+<tr><td>竞品监控Agent</td><td>按该项目功能取包，不做全量复制</td><td>装 taoge-ecom-hub（含 competitor-watch 卷）＋原 1 项</td></tr>
+<tr><td>全局技能根 ~/DoubaoWork/skills</td><td>空目录，非项目副本</td><td>未填；如需全局可见再定向投放</td></tr>
+</tbody></table>
+<p class="note">比对方式：对每个包按 master 的 24 个活包逐文件 sha256 比对（忽略 _archived-members 与打包产物）；归并前旧成员残留 133 个已移入各包 _archived-members，可逆保留。旧 slug 一律经 taoge-system-hub/_alias_旧slug索引.md 解析，不按旧名直连。</p>
 </div></body></html>
