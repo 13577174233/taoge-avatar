@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技能包总账 · 认知 OS 2026-12-11</title>
+<style>
+:root{--ink:#12294a;--ink2:#41536e;--line:#dfe5ee;--bg:#f6f8fb;--gold:#9a7b3f;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Songti SC","STSong",serif;line-height:1.75}
+.wrap{max-width:1180px;margin:0 auto;padding:48px 32px 72px}
+.eyebrow{font-family:"PingFang SC",sans-serif;font-size:12px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+h1{font-size:34px;margin:10px 0 6px;letter-spacing:.02em}
+.sub{font-family:"PingFang SC",sans-serif;font-size:13px;color:var(--ink2);margin-bottom:24px}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0 34px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.kpi b{display:block;font-family:"PingFang SC",sans-serif;font-size:28px;font-weight:600;line-height:1.2}
+.kpi span{font-family:"PingFang SC",sans-serif;font-size:12px;color:var(--ink2)}
+h2{font-size:20px;margin:38px 0 6px;padding-left:12px;border-left:4px solid var(--gold)}
+p.note{font-family:"PingFang SC",sans-serif;font-size:13px;color:var(--ink2);margin:0 0 14px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+th{background:#eef2f8;font-family:"PingFang SC",sans-serif;font-size:12px;letter-spacing:.08em;text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 12px;border-bottom:1px solid #eef1f6;vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.name{font-family:"PingFang SC",sans-serif;font-size:13px;font-weight:600;white-space:nowrap}
+td.ver{font-family:"PingFang SC",sans-serif;font-size:12px;color:var(--gold);white-space:nowrap}
+td.slug{font-family:"PingFang SC",sans-serif;font-size:11.5px;color:var(--ink2)}
+td.use{font-size:13px;color:#33455f}
+ol.rules{margin:8px 0 0 0;padding-left:22px}
+ol.rules li{margin-bottom:7px}
+.foot{font-family:"PingFang SC",sans-serif;font-size:12px;color:#7d8ba1;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+</style></head><body><div class="wrap">
+<div class="eyebrow">Cognitive OS · Skill Inventory</div>
+<h1>技能包总账：24 个自建包与 361 个外部包</h1>
+<div class="sub">统计口径 2026-12-11 ｜ 来源目录 `.user_skills` 与 `.skills` ｜ 判定标准：目录内存在 SKILL.md 记活包，仅存 _meta.json 与 ARCHIVED.md 记墓碑</div>
+
+<div class="kpi">
+<div><b>385</b><span>活包（可被命中）</span></div>
+<div><b>24</b><span>自建：12 域 hub ＋ 12 单包</span></div>
+<div><b>361</b><span>外部：官方 208 ＋ 导入 153</span></div>
+<div><b>190</b><span>墓碑（归并后不再独立命中）</span></div>
+</div>
+
+<h2>一、12 个域 hub（主入口）</h2>
+<p class="note">hub 只做三件事：认场景、指包、定纪律。命中后必须打开 members/&lt;包&gt;/PACK.md，再按其分卷路由开卷；hub 首页不得单独作为答案依据。</p>
+<table><thead><tr><th>域</th><th>包与版本</th><th>覆盖</th><th>内容</th><th>用法（怎么触发）</th></tr></thead>
+<tbody>
+<tr><td class="name">1. 系统治理</td><td class="slug">taoge-system-hub<br><span class="ver">v2.0.0</span></td><td>4 包 / 6 卷</td><td>总控与五角色伙伴团、经验蒸馏、认知 OS 总路由、饕哥分身口径、UI 评审</td><td class="use">把这件事拆成计划、按五角色推进、查系统路由、用分身口径、评审这个 UI</td></tr>
+<tr><td class="name">2. 读书系统</td><td class="slug">taoge-reading-hub<br><span class="ver">v2.0.1</span></td><td>2 包 / 3 卷</td><td>整书蒸馏与四合一笔记、平台书评分析、原子笔记双链、蒸馏瓶检索（987 节）、听书线 966 本</td><td class="use">给这本书做蒸馏、查某书的观点与金句、检索听书线判断</td></tr>
+<tr><td class="name">3. 判断方法</td><td class="slug">taoge-cognition-hub<br><span class="ver">v2.0.0</span></td><td>2 包 / 9 卷</td><td>偏差自检与能力圈、判断日志复盘、第一性原理、模型库与复习调度、系统动力学、Agent 工程与输出评测</td><td class="use">这个判断先扫一遍偏差、复盘三个月前的判断、这个环节能不能交给 Agent</td></tr>
+<tr><td class="name">4. 课程透镜</td><td class="slug">taoge-course-lens-hub<br><span class="ver">v2.1.0</span></td><td>5 包 / 19 卷</td><td>万维钢／王烁／吴军／梁宁／邱岳等 12 位讲师课程的观点回查与律表引用，B1 与 B4 小课快扫 25 门</td><td class="use">某门课某讲怎么说、给文章找出处、要一个现成配方</td></tr>
+<tr><td class="name">5. 电商经营</td><td class="slug">taoge-ecom-hub<br><span class="ver">v2.0.3</span></td><td>6 包 / 29 卷</td><td>OGSM 年度规划与三大节庆复盘、月度销售、货盘与 SKU、价格治理、竞品情报、内容投放与千川、客服私域、设计审核</td><td class="use">做 2027 规划、出中秋总结、审这批详情页、按目标 ROI 倒推成本</td></tr>
+<tr><td class="name">6. 金融投资</td><td class="slug">taoge-invest-hub<br><span class="ver">v2.0.0</span></td><td>4 包 / 19 卷</td><td>宏观与政策周期、财报与估值、行为与风险、资产配置与持仓日报、选股模型、家庭财富</td><td class="use">现在处在周期哪一段、读这份财报、8:30 出持仓日报、股债比例怎么定</td></tr>
+<tr><td class="name">7. 教育升学</td><td class="slug">taoge-edu-hub<br><span class="ver">v2.0.0</span></td><td>3 包 / 7 卷</td><td>学业规划与提分、青春期家庭、教育方法与专业选择、云南升学政策、志愿填报预案</td><td class="use">这次月考问题在哪一科、指标到校什么规则、做一版志愿预案</td></tr>
+<tr><td class="name">8. 健康医疗</td><td class="slug">taoge-health-hub<br><span class="ver">v2.0.0</span></td><td>3 包 / 13 卷</td><td>分诊与家庭日常、科学减重、四高与代谢、心脏与情绪、日常用药、营养、医学通识</td><td class="use">该挂哪个科、体检某项偏高怎么办、这个药要不要吃</td></tr>
+<tr><td class="name">9. 人文社科</td><td class="slug">taoge-humanities-hub<br><span class="ver">v2.0.0</span></td><td>3 包 / 11 卷</td><td>中国史与美术史、科技史、贸易秩序、儒家与兵法、思想前沿、法律思维、民法典、合规风险</td><td class="use">这个制度怎么演化来的、这事走规则还是走人情、读《论语》的脉络</td></tr>
+<tr><td class="name">10. 职场组织</td><td class="slug">taoge-work-hub<br><span class="ver">v2.0.0</span></td><td>3 包 / 17 卷</td><td>商业模式与公司治理、带团队与组织变革、选人与职业路线、关系与心理学、社会网络、供应链</td><td class="use">这个模式能不能成立、新任管理者时间怎么分、和领导的边界怎么划</td></tr>
+<tr><td class="name">11. 消费娱乐</td><td class="slug">taoge-consumer-hub<br><span class="ver">v2.0.0</span></td><td>3 包 / 5 卷</td><td>买手选品与跨平台比价、老饕点评、文娱行业解读、选片雷达、名酒品鉴</td><td class="use">这三款比到手价、写一篇探店点评、这周看什么、这款酒值不值</td></tr>
+<tr><td class="name">12. 内容创作</td><td class="slug">taoge-content-hub<br><span class="ver">v2.0.0</span></td><td>3 包 / 11 卷</td><td>文案与创意方法、编剧结构、传播学、创意流水线、小红书与朋友圈成品、多平台改写、个人 IP、视觉提示词、AI 短剧</td><td class="use">写一条广告语、出一篇小红书成品、做一个短剧企划</td></tr>
+</tbody></table>
+
+<h2>二、12 个自建单包</h2>
+<p class="note">不依赖 hub 路由，可单独触发；多为冠生园电商与投研专用工装。</p>
+<table><thead><tr><th>slug</th><th>版本</th><th>名称</th><th>内容</th><th>用法（怎么触发）</th></tr></thead>
+<tbody>
+<tr><td class="slug">taoge-design-audit</td><td class="ver">1.9.4</td><td class="name">电商页面设计审核</td><td>单入口双引擎：合规 D1–D6 六维十六判据＋视觉引擎＋品牌校准，输出 P0/P1/P2 判罚、证据链与复检台账</td><td class="use">审一下这个详情页、设计稿走查、这批素材能不能上、复检并更新台账</td></tr>
+<tr><td class="slug">taoge-gsy-brand-content-core</td><td class="ver">1.6</td><td class="name">冠生园品牌口径内核</td><td>可宣称／不可宣称／需附证三栏对照、荣誉有效期台账、视觉资产、证据四级、2026-11 行业事实库</td><td class="use">这句话能不能写、这个荣誉还在不在有效期、这个数据出自哪份报告</td></tr>
+<tr><td class="slug">taoge-ecom-design-team</td><td class="ver">2026-12-10 更新</td><td class="name">电商设计团队总控</td><td>brief→创意方向→版式页面→视觉生产→审核门→台账复检的流水线</td><td class="use">出图、做主图、改版、给设计方向、把一批设计任务派给角色</td></tr>
+<tr><td class="slug">taoge-douyin-commerce-script</td><td class="ver">1.0.2</td><td class="name">抖音电商口播脚本与分镜</td><td>先建商品事实卡再写稿，逐句核主张、场景、镜头证据与时长</td><td class="use">给这款产品写带货脚本、核一下脚本里的功效和参数站不站得住</td></tr>
+<tr><td class="slug">taoge-script-to-storyboard</td><td class="ver">1.0.1</td><td class="name">脚本转分镜</td><td>主镜＋连接镜方法卡与 JSON 模板，产出按模板校验</td><td class="use">把脚本转成分镜、评审这张分镜表、诊断视频为什么讲不清</td></tr>
+<tr><td class="slug">taoge-qianchuan-calculator</td><td class="ver">1.0.0</td><td class="name">千川投放计算器</td><td>按日测算 CPM／GPM／支付 ROI，目标 ROI 倒推 CPM 上限，带 Node 脚本与三组真实样本</td><td class="use">复算这条素材的 ROI、按目标 ROI 反推可承受成本、模拟佣金变动</td></tr>
+<tr><td class="slug">taoge-xhs-book-skeleton</td><td class="ver">2.5.0</td><td class="name">书的骨架·小红书卡片笔记</td><td>6 张知识卡＋1 篇短正文的手机优先版式，每本书一套视觉皮</td><td class="use">复刻「概要读书」「每天一本书」这类卡片笔记</td></tr>
+<tr><td class="slug">taoge-stock-v1</td><td class="ver">1.3.0</td><td class="name">涛哥股海模型 V1.0 说明书</td><td>趋势突破选股＋组合级回撤熔断（8% 减半／4% 解除）＋24 个月滚动回测与消融结论</td><td class="use">问模型规则与回测、问与 v3 的差异、问参数路径依赖</td></tr>
+<tr><td class="slug">taoge-stock-aggressive</td><td class="ver">1.0.0</td><td class="name">涛哥选股模型 激进版</td><td>高动量＋主动波动暴露排序（0.45z RS60＋0.25z RS20＋0.20z 量比＋0.50z ATR%）</td><td class="use">问激进版与 V1.0 差异、问双轨回测与边界</td></tr>
+<tr><td class="slug">taoge-ai-native-business-driver</td><td class="ver">1.0.0</td><td class="name">AI 原生经营驱动</td><td>四卷：品牌 GEO 三层、AI 员工四范式、智能组织与生意大脑、AI 产品方法</td><td class="use">品牌在 AI 里搜不到、AI 客服怎么立项、部门怎么 AI 化</td></tr>
+<tr><td class="slug">taoge-work-network-portal</td><td class="ver">随数据更新</td><td class="name">工作神经网络入口门户</td><td>从知识图谱 JSON 生成单文件门户：17 域、知识点、跨域突触、45 个入口文件、技能矩阵</td><td class="use">门户重建、把新产物与新技能挂进入口页</td></tr>
+<tr><td class="slug">taoge-work-report-portal</td><td class="ver">随数据更新</td><td class="name">工作报告门户巡检</td><td>每日巡检、链接健康、报告卡与计数同步、12 工作域与 14 类目录扫描</td><td class="use">门户巡检、报告卡同步、找失效链接与新增下架</td></tr>
+</tbody></table>
+
+<h2>三、外部生态（361 包，两类来源）</h2>
+<p class="note">只登记来源与规模，逐条清单随包自述，不在此重复。</p>
+<table><thead><tr><th>来源</th><th>数量</th><th>构成</th><th>代表</th></tr></thead><tbody>
+<tr><td class="name">平台官方 .skills</td><td>208</td><td>lark-* 18、doubao-* 59、其余 131 为金融数据、分析统计、设计多媒体、文档与工程工具</td><td>lark-doc／lark-base／lark-im、doubao-newmedia-writing、eastmoney-finance-data、wind-finance-data、seedream-50／seedance-25、pdf／word／ppt／sheet／html</td></tr>
+<tr><td class="name">用户导入第三方 .user_skills</td><td>153</td><td>营销增长、写作编辑、设计前端、工程方法、研究核查、健康与创作</td><td>ads／seo-audit／cro／emails、copywriting／copy-editing、refactoring-ui／frontend-design、writing-plans／systematic-debugging、deep-research／fact-check-workflow／source-verification、novel-architect</td></tr>
+<tr><td class="name">墓碑（不计入活包）</td><td>190</td><td>2026-11-20 按域归并后只留 _meta.json 与 ARCHIVED.md，ARCHIVED.md 写明「现归属」</td><td>taoge-ecom-annual-planning、taoge-read-system（旧目录）、taoge-cognition-decision-journal 等</td></tr>
+</tbody></table>
+
+<h2>四、调用总则</h2>
+<ol class="rules">
+<li>先判域：按需求落到 12 个 hub 之一，不按文件夹层级找包。</li>
+<li>再开卷：Read members/&lt;包&gt;/PACK.md，按「分卷路由」表打开 references/V*.md；本总账与 hub 首页都只是索引。</li>
+<li>旧 slug 照用：正文出现 taoge-xxx 或 review-ui-design 时，查 taoge-system-hub/_alias_旧slug索引.md 解析到「合并包＋卷」。</li>
+<li>跨域不代答：先在本域取动作，再转对应 hub；一个需求跨多卷时按 PACK 声明顺序串行。</li>
+<li>交付纪律：另一条路径回读验证；数字带口径；C 级材料不作结论；品牌宣称过 BCORE 门禁（荣誉、资质、认证、年份、编号五条）。</li>
+</ol>
+
+<div class="foot">统计方法：脚本遍历两个技能根目录，逐个判断 SKILL.md 是否存在；自建判定按 slug 前缀 taoge- 与 8 个在役 driver／专题包核对；版本号取自 SKILL.md 的 YAML 头，无版本号者标注更新日期。本页不收录墓碑明细，墓碑清单见 taoge-system-hub/_alias_旧slug索引.md。</div>
+</div></body></html>
