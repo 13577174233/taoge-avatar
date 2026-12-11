@@ -1,8 +1,8 @@
 {
  "name": "taoge-distill-bottle",
- "version": "3.2.1",
- "skill_md_lines": 7627,
- "skill_md_bytes": 540391,
+ "version": "3.7.0",
+ "skill_md_lines": 32324,
+ "skill_md_bytes": 2679566,
  "references": 0,
  "references_files": [],
  "has_assets": false,
@@ -10,10 +10,16 @@
   "skill_md_le_400_lines": false,
   "has_references": false
  },
- "generated_at": "2026-12-10",
+ "generated_at": "2026-12-11",
  "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
- "version_source": "2026-12-11 与 PACK.md 3.2.1 对齐（档案行 200 节回源复算，15 节数值订正，含 TS-169/191 补写；结构仍为 220 节、索引 220 行、2,400 律 TSL1–2400）",
- "skill_md_sha256_12": "02b774d6b6c3",
- "meta_refreshed_at": "2026-12-11T11:19:30+08:00",
- "pack_bytes": 540391
+ "version_source": "2026-12-11 v3.7 S7 决策规则返工试点 7 节：TS-004/005/020/138/147/158/161 改写为「触发问题—动作—律号」句式，应用场景去模板；987 节、11,570 律 TSL1–11570",
+ "skill_md_sha256_12": "b53b82a2a831",
+ "meta_refreshed_at": "2026-12-11T16:40:00+08:00",
+ "pack_bytes": 2679566,
+ "bytes": 2679566,
+ "lines": 32325,
+ "sha": "b53b82a2a831",
+ "sections": 987,
+ "index_rows": 987,
+ "note": "v3.7.0 = v3.6.0 + 7 节 S7 返工（S7 满分 41 本）；732 节仍骨架级"
 }
