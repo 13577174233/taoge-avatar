@@ -1,8 +1,8 @@
 {
  "name": "taoge-distill-bottle",
- "version": "3.8.2",
- "skill_md_lines": 32340,
- "skill_md_bytes": 2693646,
+ "version": "3.8.3",
+ "skill_md_lines": 32368,
+ "skill_md_bytes": 2703459,
  "references": 0,
  "references_files": [],
  "has_assets": false,
@@ -10,16 +10,16 @@
   "skill_md_le_400_lines": false,
   "has_references": false
  },
- "generated_at": "2026-12-11",
+ "generated_at": "2026-12-12",
  "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
- "version_source": "2026-12-11 v3.8.2 S5／S6／S7 第四轮 6 本（094/095/097/098/099/100），累计 30 节改写、29 本升 A；TS-099 重复节已并入第 119 节",
- "skill_md_sha256_12": "9091a57757d0",
- "meta_refreshed_at": "2026-12-11T21:40:00+08:00",
- "pack_bytes": 2693646,
- "bytes": 2693646,
- "lines": 32340,
- "sha": "9091a57757d0",
+ "version_source": "2026-12-12 v3.8.3 S5／S6／S7 第五轮 6 本（101/102/103/104/105/106），累计 36 节改写、35 本升 A",
+ "skill_md_sha256_12": "462e1a23b473",
+ "meta_refreshed_at": "2026-12-12T12:00:00+08:00",
+ "pack_bytes": 2703459,
+ "bytes": 2703459,
+ "lines": 32368,
+ "sha": "462e1a23b473",
  "sections": 997,
  "index_rows": 997,
- "note": "v3.8.2 = 30 节 S7 返工＋12 本判断层与反例（S7 满分 63 本、A 209/B 25）；903 节仍模板化"
+ "note": "v3.8.3 = 36 节 S7 返工＋17 本判断层与反例（S7 满分 69 本、A 215/B 19）；897 节仍模板化"
 }
