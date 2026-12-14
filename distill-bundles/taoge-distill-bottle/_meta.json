@@ -2,7 +2,7 @@
   "name": "taoge-distill-bottle",
   "version": "3.9.11",
   "skill_md_lines": 59363,
-  "skill_md_bytes": 7898288,
+  "skill_md_bytes": 7898289,
   "references": 0,
   "references_files": [],
   "has_assets": false,
@@ -14,12 +14,12 @@
   "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
   "version_source": "2026-12-14 v3.9.11 补维第2轮 TS-610—621 共12本：律表12行人工重写＋笔记整篇改提炼版，档案行笔记字数回填（sections 不变 987）",
   "skill_md_sha256_12": "2a43e84aa9ad",
-  "meta_refreshed_at": "2026-12-14T10:20:00+08:00",
-  "pack_bytes": 7898288,
-  "bytes": 7898288,
+  "meta_refreshed_at": "2026-12-14T13:40:00+08:00",
+  "pack_bytes": 7898289,
+  "bytes": 7898289,
   "lines": 59363,
-  "sha": "e14c1a2a12fb",
+  "sha": "450673ac90ec",
   "sections": 987,
   "index_rows": 987,
-  "note": "v3.9.11 = 补维第2轮 12 本（610—621）D→A，qa 全部 100.0；全库复跑 A 272／B 0／C 0／D 694、均分 35.3、后766均 21.36（A 72）；蒸馏瓶节数与结构未变，仅档案行笔记字符数刷新"
+  "note": "v3.9.11 = 补维第2轮 12 本（610—621）D→A，qa 全部 100.0；全库复跑 A 272／B 0／C 0／D 694、均分 35.3、后766均 21.36（A 72）；蒸馏瓶节数与结构未变，仅档案行笔记字符数刷新；头部 version 字段同步改 3.9.11（7,898,289 B／sha 450673ac90ec）"
 }
