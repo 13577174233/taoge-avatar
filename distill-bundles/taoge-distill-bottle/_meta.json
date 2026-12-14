@@ -1,25 +1,25 @@
 {
- "name": "taoge-distill-bottle",
- "version": "3.9.10",
- "skill_md_lines": 59363,
- "skill_md_bytes": 7898297,
- "references": 0,
- "references_files": [],
- "has_assets": false,
- "spec_check": {
-  "skill_md_le_400_lines": false,
-  "has_references": false
- },
- "generated_at": "2026-12-14",
- "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
- "version_source": "2026-12-14 v3.9.10 补维第1轮 TS-597—609 共12本：律表12行人工重写＋笔记整篇改提炼版，档案行笔记字数回填（sections 不变 987）",
- "skill_md_sha256_12": "2a43e84aa9ad",
- "meta_refreshed_at": "2026-12-14T04:50:46+08:00",
- "pack_bytes": 7898297,
- "bytes": 7898297,
- "lines": 59363,
- "sha": "2a43e84aa9ad",
- "sections": 987,
- "index_rows": 987,
- "note": "v3.9.10 = 补维第1轮 12 本（597–604、606–609）D→A，qa 全部 100.0；蒸馏瓶节数与结构未变，仅档案行笔记字符数刷新；全库 A 260／B 0／C 0／D 706（待全库复跑确认）"
+  "name": "taoge-distill-bottle",
+  "version": "3.9.11",
+  "skill_md_lines": 59363,
+  "skill_md_bytes": 7898288,
+  "references": 0,
+  "references_files": [],
+  "has_assets": false,
+  "spec_check": {
+    "skill_md_le_400_lines": false,
+    "has_references": false
+  },
+  "generated_at": "2026-12-14",
+  "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
+  "version_source": "2026-12-14 v3.9.11 补维第2轮 TS-610—621 共12本：律表12行人工重写＋笔记整篇改提炼版，档案行笔记字数回填（sections 不变 987）",
+  "skill_md_sha256_12": "2a43e84aa9ad",
+  "meta_refreshed_at": "2026-12-14T10:20:00+08:00",
+  "pack_bytes": 7898288,
+  "bytes": 7898288,
+  "lines": 59363,
+  "sha": "e14c1a2a12fb",
+  "sections": 987,
+  "index_rows": 987,
+  "note": "v3.9.11 = 补维第2轮 12 本（610—621）D→A，qa 全部 100.0；全库复跑 A 272／B 0／C 0／D 694、均分 35.3、后766均 21.36（A 72）；蒸馏瓶节数与结构未变，仅档案行笔记字符数刷新"
 }
