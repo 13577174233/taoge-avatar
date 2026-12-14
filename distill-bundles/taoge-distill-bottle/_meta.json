@@ -1,8 +1,8 @@
 {
  "name": "taoge-distill-bottle",
- "version": "3.9.9",
+ "version": "3.9.10",
  "skill_md_lines": 59363,
- "skill_md_bytes": 7898302,
+ "skill_md_bytes": 7898297,
  "references": 0,
  "references_files": [],
  "has_assets": false,
@@ -12,14 +12,14 @@
  },
  "generated_at": "2026-12-14",
  "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
- "version_source": "2026-12-14 v3.9.9 听书线第十一批 100 节（TS-579～678，节 599–698，律号 TSL6937–8136）按七段体整节重写；累计改写 566 节；收口对 599–698 框架段直陈化 1,535 处",
- "skill_md_sha256_12": "f3a3517ea055",
- "meta_refreshed_at": "2026-12-14T21:30:00+08:00",
- "pack_bytes": 7898302,
- "bytes": 7898302,
+ "version_source": "2026-12-14 v3.9.10 补维第1轮 TS-597—609 共12本：律表12行人工重写＋笔记整篇改提炼版，档案行笔记字数回填（sections 不变 987）",
+ "skill_md_sha256_12": "2a43e84aa9ad",
+ "meta_refreshed_at": "2026-12-14T04:50:46+08:00",
+ "pack_bytes": 7898297,
+ "bytes": 7898297,
  "lines": 59363,
- "sha": "f3a3517ea055",
+ "sha": "2a43e84aa9ad",
  "sections": 987,
  "index_rows": 987,
- "note": "v3.9.9 = 566 节 S7 返工；TS-579～678 共 100 节并入；599–698 框架段直陈化 1,535 处；S1—S6 补维 16 本（TS-579～595）全部由 D 升 A（98.3–100.0，其中 592–595 改提炼版笔记）；全库 A 248／B 0／C 0／D 718，均分 33.3"
+ "note": "v3.9.10 = 补维第1轮 12 本（597–604、606–609）D→A，qa 全部 100.0；蒸馏瓶节数与结构未变，仅档案行笔记字符数刷新；全库 A 260／B 0／C 0／D 706（待全库复跑确认）"
 }
