@@ -1,0 +1,16 @@
+{
+  "name": "taoge-avatar",
+  "version": "1.1.0",
+  "skill_md_lines": 601,
+  "skill_md_bytes": 135727,
+  "references": 0,
+  "references_files": [],
+  "has_assets": false,
+  "spec_check": {
+    "skill_md_le_400_lines": false,
+    "has_references": false
+  },
+  "generated_at": "2026-12-11",
+  "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
+  "version_source": "1.1.0（2026-12-11 口径统一：frontmatter／README／正文第二节三处同数，旧 48 透镜／2,742 模型／v2.21 口径作废）"
+}
