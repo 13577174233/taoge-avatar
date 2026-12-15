@@ -1,64 +1,64 @@
 {
- "name": "taoge-distill-bottle",
- "version": "4.1.0",
- "skill_md_lines": 1197,
- "skill_md_bytes": 188631,
- "references": 0,
- "references_files": [],
- "has_assets": false,
- "spec_check": {
-  "skill_md_le_400_lines": false,
-  "has_references": false
- },
- "generated_at": "2026-12-15",
- "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
- "version_source": "2026-12-15 v4.1：①994 节按域分卷为 9 卷（PACK 改为总卷索引）；②S7<8 的 147 节决策规则与应用场景全部改写到位，节 21—986 复算 bad 0、S7 满分；全库均分 42.7→43.7",
- "skill_md_sha256_12": "409cbd78b4f9",
- "meta_refreshed_at": "2026-12-15T23:59:00+08:00",
- "pack_bytes": 188631,
- "bytes": 188631,
- "lines": 1197,
- "sha": "409cbd78b4f9",
- "sections": 994,
- "index_rows": 994,
- "note": "2026-12-15 三次变更：①按域分卷 v4.0（9 卷／994 节）；②S7 返修 147 节；③补维第 8 轮 12 本（TS-682—687、690—695）档案行笔记字数回填，V4 310,101 B／sha 7d556168c258，合计 8,088,324 B",
- "volumes": {
-  "V0-手读线与课程.md": {
-   "bytes": 91692,
-   "sha12": "3fce92615b34"
+  "name": "taoge-distill-bottle",
+  "version": "4.1.0",
+  "skill_md_lines": 1197,
+  "skill_md_bytes": 188631,
+  "references": 0,
+  "references_files": [],
+  "has_assets": false,
+  "spec_check": {
+    "skill_md_le_400_lines": false,
+    "has_references": false
   },
-  "V1-投资与金融.md": {
-   "bytes": 1555142,
-   "sha12": "58e0c3779878"
+  "generated_at": "2026-12-15",
+  "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
+  "version_source": "2026-12-15 v4.1：①994 节按域分卷为 9 卷（PACK 改为总卷索引）；②S7<8 的 147 节决策规则与应用场景全部改写到位，节 21—986 复算 bad 0、S7 满分；全库均分 42.7→43.7",
+  "skill_md_sha256_12": "127b60be8002",
+  "meta_refreshed_at": "2026-12-15T23:59:00+08:00",
+  "pack_bytes": 188631,
+  "bytes": 188631,
+  "lines": 1197,
+  "sha": "127b60be8002",
+  "sections": 994,
+  "index_rows": 994,
+  "note": "2026-12-15 四次变更：①按域分卷 v4.0（9 卷／994 节）；②S7 返修 147 节；③补维第 8 轮 12 本（TS-682—687、690—695）档案行笔记字数回填，V4 310,101 B／sha 7d556168c258；④分卷表 9 卷 sha12 全量按磁盘重算（原表 8 卷为分卷时旧值，与盘不符），合计 8,088,324 B，PACK sha 127b60be8002",
+  "volumes": {
+    "V0-手读线与课程.md": {
+      "bytes": 91692,
+      "sha12": "06a8fbdd000a"
+    },
+    "V1-投资与金融.md": {
+      "bytes": 1555142,
+      "sha12": "ae54b2ffe601"
+    },
+    "V2-上-企业与战略.md": {
+      "bytes": 2362080,
+      "sha12": "0705a26450ff"
+    },
+    "V2-中-企业与战略.md": {
+      "bytes": 2342426,
+      "sha12": "31ee012928b6"
+    },
+    "V3-管理与组织.md": {
+      "bytes": 512382,
+      "sha12": "b2eee45a9d9c"
+    },
+    "V4-营销与消费.md": {
+      "bytes": 310101,
+      "sha12": "7d556168c258"
+    },
+    "V5-思维与决策.md": {
+      "bytes": 334639,
+      "sha12": "75ca05cb4e3c"
+    },
+    "V6-科技与产业.md": {
+      "bytes": 110199,
+      "sha12": "ac444ceb98fa"
+    },
+    "V7-人文史与政策.md": {
+      "bytes": 469663,
+      "sha12": "1fc2f23e51fa"
+    }
   },
-  "V2-上-企业与战略.md": {
-   "bytes": 2362080,
-   "sha12": "6dc10994eec4"
-  },
-  "V2-中-企业与战略.md": {
-   "bytes": 2342426,
-   "sha12": "aed98925e20b"
-  },
-  "V3-管理与组织.md": {
-   "bytes": 512382,
-   "sha12": "86e92ea25c02"
-  },
-  "V4-营销与消费.md": {
-   "bytes": 310101,
-   "sha12": "7d556168c258"
-  },
-  "V5-思维与决策.md": {
-   "bytes": 334639,
-   "sha12": "a27455bcf589"
-  },
-  "V6-科技与产业.md": {
-   "bytes": 110199,
-   "sha12": "21822d699d19"
-  },
-  "V7-人文史与政策.md": {
-   "bytes": 469663,
-   "sha12": "5880685dcb8b"
-  }
- },
- "volumes_total_bytes": 8088324
+  "volumes_total_bytes": 8088324
 }
