@@ -1,8 +1,8 @@
 {
   "name": "taoge-distill-bottle",
   "version": "3.10.0",
-  "skill_md_lines": 61930,
-  "skill_md_bytes": 8125484,
+  "skill_md_lines": 63151,
+  "skill_md_bytes": 8181226,
   "references": 0,
   "references_files": [],
   "has_assets": false,
@@ -10,16 +10,16 @@
     "skill_md_le_400_lines": false,
     "has_references": false
   },
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
-  "version_source": "2026-12-14 v3.10.0 之上做补维第 5 轮：TS-646—657 共 12 本 D 级重写律表 12 律＋笔记改 v2.1 提炼版，均升至 100.0／A；PACK 回填该 12 节（节 666—677）档案行笔记字数，结构仍 987 节",
-  "skill_md_sha256_12": "18328d40cc3a",
-  "meta_refreshed_at": "2026-12-14T19:40:00+08:00",
-  "pack_bytes": 8125484,
-  "bytes": 8125484,
-  "lines": 61930,
-  "sha": "18328d40cc3a",
+  "version_source": "2026-12-15 按 100 本节拍整节重写：节 799—898（TS-779—878）共 100 节全部七段体重写，节数仍 987",
+  "skill_md_sha256_12": "ab4fd8f6d879",
+  "meta_refreshed_at": "2026-12-15T00:55:00+08:00",
+  "pack_bytes": 8181226,
+  "bytes": 8181226,
+  "lines": 63151,
+  "sha": "ab4fd8f6d879",
   "sections": 987,
   "index_rows": 987,
-  "note": "补维第 5 轮（TS-646—657）：律表 12 律六列全部人工重写（锚点逐字命中、短名末字避 BREAK），笔记改 v2.1 九段提炼版（1,635—1,854 字符，正文比 0.17—0.28）；qa 复跑 A 296→308、D 670→658、均分 38.2→39.2、后766 均 24.93→26.27；PACK 8,125,506→8,125,484 B（-22 B，仅档案行字数变化）、61,930 行不变、sha f7d054dcc843→18328d40cc3a"
+  "note": "节批 799—898（100 节）：逐节经 val200 七项校验 bad=0（金句逐字回原文、4 条 TSL 决策规则、边界 5 条、档案行落 TS 号、律号在 st..st+11），fixnote 回填笔记真实字数，set200 整节替换；PACK 8,125,484→8,181,226 B（+55,742）、61,930→63,151 行、987 节不变、sha 18328d40cc3a→ab4fd8f6d879"
 }
