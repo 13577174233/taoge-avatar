@@ -1,8 +1,8 @@
 {
   "name": "taoge-distill-bottle",
-  "version": "4.1.0",
-  "skill_md_lines": 1197,
-  "skill_md_bytes": 188631,
+  "version": "4.2.0",
+  "skill_md_lines": 1203,
+  "skill_md_bytes": 189712,
   "references": 0,
   "references_files": [],
   "has_assets": false,
@@ -12,20 +12,20 @@
   },
   "generated_at": "2026-12-15",
   "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
-  "version_source": "2026-12-15 v4.1：①994 节按域分卷为 9 卷（PACK 改为总卷索引）；②S7<8 的 147 节决策规则与应用场景全部改写到位，节 21—986 复算 bad 0、S7 满分；全库均分 42.7→43.7",
-  "skill_md_sha256_12": "127b60be8002",
+  "version_source": "2026-12-15 v4.2：手读线补第 995—997 节（置身事内／21世纪资本论／债务危机），V0 卷 28→31 节，全库 994→997 节",
+  "skill_md_sha256_12": "dc5bff4625c1",
   "meta_refreshed_at": "2026-12-15T23:59:00+08:00",
-  "pack_bytes": 188631,
-  "bytes": 188631,
-  "lines": 1197,
-  "sha": "127b60be8002",
-  "sections": 994,
-  "index_rows": 994,
-  "note": "2026-12-15 四次变更：①按域分卷 v4.0（9 卷／994 节）；②S7 返修 147 节；③补维第 8 轮 12 本（TS-682—687、690—695）档案行笔记字数回填，V4 310,101 B／sha 7d556168c258；④分卷表 9 卷 sha12 全量按磁盘重算（原表 8 卷为分卷时旧值，与盘不符），合计 8,088,324 B，PACK sha 127b60be8002",
+  "pack_bytes": 189712,
+  "bytes": 189712,
+  "lines": 1203,
+  "sha": "dc5bff4625c1",
+  "sections": 997,
+  "index_rows": 997,
+  "note": "2026-12-15 补维五十本（TS-696、698—747／节 716—767）回填笔记字数；V4 309,995 B／1160f91453f4、V5 334,613 B／aa75d84dca26、V6 110,193 B／a628a43761dd、V7 469,635 B／9510d863c5c7、V0 校正 4705321fb327；9 卷合计 8,098,308 B；总卷 189,712 B／sha dc5bff4625c1；997 节",
   "volumes": {
     "V0-手读线与课程.md": {
-      "bytes": 91692,
-      "sha12": "06a8fbdd000a"
+      "bytes": 101842,
+      "sha12": "4705321fb327"
     },
     "V1-投资与金融.md": {
       "bytes": 1555142,
@@ -44,21 +44,21 @@
       "sha12": "b2eee45a9d9c"
     },
     "V4-营销与消费.md": {
-      "bytes": 310101,
-      "sha12": "7d556168c258"
+      "bytes": 309995,
+      "sha12": "1160f91453f4"
     },
     "V5-思维与决策.md": {
-      "bytes": 334639,
-      "sha12": "75ca05cb4e3c"
+      "bytes": 334613,
+      "sha12": "aa75d84dca26"
     },
     "V6-科技与产业.md": {
-      "bytes": 110199,
-      "sha12": "ac444ceb98fa"
+      "bytes": 110193,
+      "sha12": "a628a43761dd"
     },
     "V7-人文史与政策.md": {
-      "bytes": 469663,
-      "sha12": "1fc2f23e51fa"
+      "bytes": 469635,
+      "sha12": "9510d863c5c7"
     }
   },
-  "volumes_total_bytes": 8088324
+  "volumes_total_bytes": 8098474
 }
