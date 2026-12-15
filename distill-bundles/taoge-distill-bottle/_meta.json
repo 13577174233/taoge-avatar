@@ -1,8 +1,8 @@
 {
   "name": "taoge-distill-bottle",
   "version": "4.2.0",
-  "skill_md_lines": 1203,
-  "skill_md_bytes": 189712,
+  "skill_md_lines": 1205,
+  "skill_md_bytes": 190010,
   "references": 0,
   "references_files": [],
   "has_assets": false,
@@ -13,15 +13,15 @@
   "generated_at": "2026-12-15",
   "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
   "version_source": "2026-12-15 v4.2：手读线补第 995—997 节（置身事内／21世纪资本论／债务危机），V0 卷 28→31 节，全库 994→997 节",
-  "skill_md_sha256_12": "dc5bff4625c1",
-  "meta_refreshed_at": "2026-12-15T23:59:00+08:00",
-  "pack_bytes": 189712,
-  "bytes": 189712,
-  "lines": 1203,
-  "sha": "dc5bff4625c1",
+  "skill_md_sha256_12": "3e75dc59b3d3",
+  "meta_refreshed_at": "2026-12-15T11:46:34+08:00",
+  "pack_bytes": 190010,
+  "bytes": 190010,
+  "lines": 1205,
+  "sha": "3e75dc59b3d3",
   "sections": 997,
   "index_rows": 997,
-  "note": "2026-12-15 补维五十本（TS-696、698—747／节 716—767）回填笔记字数；V4 309,995 B／1160f91453f4、V5 334,613 B／aa75d84dca26、V6 110,193 B／a628a43761dd、V7 469,635 B／9510d863c5c7、V0 校正 4705321fb327；9 卷合计 8,098,308 B；总卷 189,712 B／sha dc5bff4625c1；997 节",
+  "note": "2026-12-15 补维第十轮五十本（TS-749—800，跳 757／791，节 769—820）回填笔记字数；V5 334,513 B／78bdb5d36fa4、V6 110,157 B／3f803dad29cf、V7 469,503 B／78f7f6eb5a4c；9 卷合计 8,098,040 B；总卷 190,010 B／sha 3e75dc59b3d3；997 节",
   "volumes": {
     "V0-手读线与课程.md": {
       "bytes": 101842,
@@ -48,17 +48,17 @@
       "sha12": "1160f91453f4"
     },
     "V5-思维与决策.md": {
-      "bytes": 334613,
-      "sha12": "aa75d84dca26"
+      "bytes": 334513,
+      "sha12": "78bdb5d36fa4"
     },
     "V6-科技与产业.md": {
-      "bytes": 110193,
-      "sha12": "a628a43761dd"
+      "bytes": 110157,
+      "sha12": "3f803dad29cf"
     },
     "V7-人文史与政策.md": {
-      "bytes": 469635,
-      "sha12": "9510d863c5c7"
+      "bytes": 469503,
+      "sha12": "78f7f6eb5a4c"
     }
   },
-  "volumes_total_bytes": 8098474
+  "volumes_total_bytes": 8098040
 }
