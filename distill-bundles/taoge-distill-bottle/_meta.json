@@ -1,1 +1,64 @@
-/Users/tanghaitao/Library/Application Support/DoubaoWork/Default/.doubaowork/agent_mode/workspace/.user_skills/taoge-reading-hub/members/taoge-distill-bottle/_meta.json
+{
+  "name": "taoge-distill-bottle",
+  "version": "4.3.0",
+  "skill_md_lines": 1213,
+  "skill_md_bytes": 192091,
+  "references": 0,
+  "references_files": [],
+  "has_assets": false,
+  "spec_check": {
+    "skill_md_le_400_lines": false,
+    "has_references": false
+  },
+  "generated_at": "2026-12-16",
+  "generator": "skill-audit-20261113（按 WorkBuddy specs/skill-spec.md v1.0 补登，未新增知识）",
+  "version_source": "2026-12-16 v4.3：手读线补第 998—1000 节（国家为什么会失败／大转型／资本主义社会主义与民主），V0 卷 31→34 节，全库 997→1000 节",
+  "skill_md_sha256_12": "1c3a1beaae8c",
+  "meta_refreshed_at": "2026-12-16T11:30:00+08:00",
+  "pack_bytes": 192091,
+  "bytes": 192091,
+  "lines": 1213,
+  "sha": "1c3a1beaae8c",
+  "sections": 1000,
+  "index_rows": 1049,
+  "note": "2026-12-16 补维第 13 轮收口：TS-904—966 共 60 本律表与笔记 v2.1 提炼版落盘，qa_ts.py 复核全部 A、各 100.0 分；全库 966 本 A 603／D 363、均分 67.2、中位 93.3、最高 100.0、最低 5.0；段 TS-854—966 清零。蒸馏瓶节 924—986 笔记字数按实测回填（10 节 977—986 连同七段正文按最终笔记与律表重写，金句锚点 bad=0）；9 卷合计 8,105,404 B；总卷 192,091 B／sha 1c3a1beaae8c；1000 节；2026-12-16 手读线第 31—33 本入瓶（998—1000 节），全库 1000 节，9 卷合计 8,105,404 B，总卷 192,091 B／sha 1c3a1beaae8c，手读线 33 本。",
+  "volumes": {
+    "V0-手读线与课程.md": {
+      "bytes": 110289,
+      "sha12": "a613c92b78eb"
+    },
+    "V1-投资与金融.md": {
+      "bytes": 1555142,
+      "sha12": "ae54b2ffe601"
+    },
+    "V2-上-企业与战略.md": {
+      "bytes": 2362080,
+      "sha12": "0705a26450ff"
+    },
+    "V2-中-企业与战略.md": {
+      "bytes": 2342426,
+      "sha12": "31ee012928b6"
+    },
+    "V3-管理与组织.md": {
+      "bytes": 512382,
+      "sha12": "b2eee45a9d9c"
+    },
+    "V4-营销与消费.md": {
+      "bytes": 309995,
+      "sha12": "1160f91453f4"
+    },
+    "V5-思维与决策.md": {
+      "bytes": 334166,
+      "sha12": "7644888ef1b1"
+    },
+    "V6-科技与产业.md": {
+      "bytes": 109887,
+      "sha12": "76f6a00a2ec6"
+    },
+    "V7-人文史与政策.md": {
+      "bytes": 469037,
+      "sha12": "d36d52e53778"
+    }
+  },
+  "volumes_total_bytes": 8105404
+}
